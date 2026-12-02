@@ -13,8 +13,8 @@ const LINKS = [
 /** A section counts as active once its top passes this line, just under the bar. */
 const ACTIVE_LINE = 120;
 
-function useBarState(ref: React.RefObject<HTMLElement | null>) {
-  const [solid, setSolid] = useState(false);
+function useBarState(ref: React.RefObject<HTMLElement | null>, startSolid: boolean) {
+  const [solid, setSolid] = useState(startSolid);
   const [active, setActive] = useState<string | null>(null);
 
   useEffect(() => {
@@ -51,9 +51,11 @@ function useBarState(ref: React.RefObject<HTMLElement | null>) {
   return { solid, active };
 }
 
-export function TopBar() {
+/** base goes in front of the section links: "/" on pages other than home. */
+export function TopBar({ base = "" }: { base?: string }) {
   const ref = useRef<HTMLDivElement>(null);
-  const { solid, active } = useBarState(ref);
+  // Other pages have no hero, so the bar is solid from the first paint.
+  const { solid, active } = useBarState(ref, base !== "");
 
   return (
     <div
@@ -67,7 +69,7 @@ export function TopBar() {
         {LINKS.map(({ id, short, long }) => (
           <a
             key={id}
-            href={`#${id}`}
+            href={`${base}#${id}`}
             aria-current={id === active ? "location" : undefined}
             className={`inline-flex min-h-tap min-w-tap flex-none items-center justify-center rounded-lg border px-2 text-[13px] font-medium no-underline backdrop-blur-sm focus-visible:-outline-offset-4 focus-visible:outline-current sm:px-3 sm:text-[15px] md:px-4 ${
               id === active
