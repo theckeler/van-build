@@ -1,5 +1,7 @@
 # Next build: rear garage + queen bed frame (v1 parts list)
 
+**Last updated:** 2026-12-02
+
 Shown on the site under "What's next": flatline bike tray on the driver side, Canyon Cargo tray on the passenger side, 80/20 side cabinets and a queen bed platform above.
 
 Prices are ballpark and unverified. Check current pricing before ordering.

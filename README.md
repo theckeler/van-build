@@ -1,5 +1,7 @@
 # Sprinter Build Sheet
 
+**Last updated:** 2026-12-02
+
 Build sheet and trip gallery for a DIY overland 2023 Mercedes Sprinter 2500 AWD (VS30, 144" high roof).
 
 Currently a plain static site (no framework, no build step). A Next.js rebuild is planned; see CLAUDE.md.

@@ -1,5 +1,7 @@
 # Trip data plan
 
+**Last updated:** 2026-12-02
+
 Goal: replace guessed itineraries with real trip data, then add trip pages, a stats row, a state-level map and a trailhead FAQ.
 
 ## Direction

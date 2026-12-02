@@ -1,10 +1,38 @@
 # Van site: handoff for Claude Code
 
+**Last updated:** 2026-12-02
+
 Todd's 2023 Mercedes Sprinter 2500 AWD (VS30, 144" high roof) DIY overland build. This repo started as a single static page called "Sprinter Build Sheet" (plain HTML/CSS/JS in this folder, hosted as a Claude artifact). It is being rebuilt as a Next.js site that grows into an adventure site but stays van-focused.
 
-**Start with `docs/plan.md`.** It is the roadmap: Phase 1 Next.js rebuild, Phase 2 trip data gathered in Chrome from Todd's signed-in accounts (Garmin Connect first), Phase 3 trip pages and stats, Phase 4 polish.
+## Start here, every session
+1. Read `STATUS.md`, then `docs/plan.md` (the roadmap: Phase 1 Next.js rebuild, Phase 2 trip data gathered in Chrome from Todd's signed-in accounts, Phase 3 trip pages and stats, Phase 4 polish).
+2. Run `bin/doc-dates.sh`. Review anything it flags against `docs/decisions.md` before relying on it. A doc more than 30 days past its date: ask Todd to review it first.
+3. Tell Todd in a few lines where things stand and what is next, then ask what he wants to do.
 
-Todd is a senior front-end developer (React, TypeScript, Tailwind, design systems, WCAG). Skip basic explanations. He dislikes heavy use of em dashes in prose, so avoid them in copy and comments.
+Todd is a senior front-end developer (React, TypeScript, Tailwind, design systems, WCAG). Skip basic explanations. He dislikes heavy use of em dashes in prose, so avoid them in copy and comments. His writing voice is in `~/websites/ai-workspace-playbook/playbook/voice.md` (style only; the playbook is read-only for this repo).
+
+## How Todd wants Claude to work
+Process comes from his playbook and his other repos. Private details from those repos never come into this public one.
+- **Be straight with him.** If an idea costs speed, works against the site's goals or is a smaller win than it sounds, say so and recommend. Don't just list options.
+- **Decisions carry a status** in `docs/decisions.md`: Proposed (Claude's call), Agreed (Todd), Superseded. Date every one.
+- **Git.** While planning, edit on `main`, uncommitted, and commit or push only when Todd says, each one. Once the `next` build starts: one piece per PR, and Todd merges. Claude never merges. Docs, decisions and `STATUS.md` updates go with the PR, not during the work.
+- **Small, checked edits** to shared files, not scripts that rewrite a whole file (a rewrite script once emptied a decisions log on another project).
+- **Say what was not verified.** The agent is never the only check. Todd reviews the code.
+- **Docs Claude writes** are plain and neutral: no "I", no sign-off, no em dashes, no Oxford commas, real numbers.
+- **Component code lives with the component.** Its CSS and functions sit in the file that owns the markup. Shared files hold only tokens and utilities more than one component uses. Deleting a component's file removes its code too.
+- **End of each session:** update `STATUS.md`.
+
+## Frontend conventions
+Same rules as Todd's van control panel, so the two stay consistent.
+- **Tokens in one place** (CSS variables plus `tailwind.config`). No raw hex and no raw Tailwind palette colors in components. Use semantic tokens.
+- **No UI component libraries.** Small own components. Native `<dialog>`, `<details>` and the popover API for lightbox, menus and drawers.
+- **One key per component, in every hook.** Example: `ThemeToggle` is `ui/ThemeToggle.tsx`, the root has `data-vb="theme-toggle"`, and any CSS class is `.vb-theme-toggle`. One search finds all of it.
+- **Mobile first.** Design and test at 375px, then 768 and 1280. Tap targets at least 44px, gutters from the shared `--pad`.
+- **Every input, select and textarea is 16px** at every width, or iPhones zoom on tap.
+- **Let the layout flow.** No negative margins. No explicit heights or widths unless really needed (images, icons, full-height drawers).
+- **Accessibility.** Icon-only buttons have an `aria-label` and a visible focus ring. Color is never the only signal.
+- **Performance budget, measured with real throttling:** mobile LCP under 2.5s, CLS under 0.05, small JS on content pages. Set it before the photos are ported, not after.
+- Pick the Tailwind major version deliberately and record it in `docs/decisions.md`.
 
 ## Target stack
 - Next.js App Router, TypeScript, Tailwind CSS, static export (`output: "export"`), deployed on Vercel.
@@ -74,7 +102,9 @@ Trips in the gallery now (js/photos.js):
 Unconfirmed: Tsali & Pisgah May 2025, Land Between the Lakes, Michigan + Wisconsin ferry trip, NW Michigan bikepacking 2023.
 
 ## Docs
-- docs/plan.md: the roadmap and the Chrome sign-in workflow. Read first.
+- STATUS.md: where it stands and what is next. Read first.
+- bin/doc-dates.sh: flags docs that may have drifted.
+- docs/plan.md: the roadmap and the Chrome sign-in workflow.
 - docs/trip-data-plan.md: sources, privacy and trips to verify for the trip pages.
 - docs/decisions.md: why the site is built the way it is.
 - docs/garage-bed-build.md: the next van build (garage + queen bed), parts and cut list.

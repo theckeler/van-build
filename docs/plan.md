@@ -1,9 +1,14 @@
 # Plan
 
+**Last updated:** 2026-12-02
+
 Work in this order. Check off as phases land.
 
 ## Phase 1: Next.js rebuild (branch `next`)
-- [ ] Scaffold Next.js App Router + TypeScript + Tailwind, static export.
+- [ ] Scaffold Next.js App Router + TypeScript + Tailwind, static export. Record the Tailwind version choice in `docs/decisions.md`.
+- [ ] Confirm the static export builds and previews on Vercel before porting components.
+- [ ] Write a per-component checklist here: source files, acceptance check (screenshots light and dark, desktop and 390px), gotchas (`--pad` edge, masonry repacks only when the column count changes). Build one finished component as the pattern. Follow the frontend conventions in `CLAUDE.md`.
+- [ ] Ship one component per PR. Todd merges.
 - [ ] Port design tokens (light/dark, orange accent, Geist, shared `--pad` edge) into CSS variables + tailwind.config.
 - [ ] Port components: top bar, hero with fade, build cards, control panel section, What's next, gallery (masonry + lightbox + sticky trip titles), theme toggle.
 - [ ] Move trip data from `js/photos.js` + `js/ratios.js` into typed data files.

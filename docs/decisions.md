@@ -1,5 +1,7 @@
 # Decisions
 
+**Last updated:** 2026-12-02
+
 Short log of choices made for this site, newest last.
 
 - **Static first.** Started as one HTML page with a masonry gallery, light and dark themes, and an orange accent matching Todd's other recent builds.
