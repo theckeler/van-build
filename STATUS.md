@@ -10,7 +10,7 @@
 3. Chrome data session (Sonnet): Phase 2 in `docs/plan.md`, after a quick read-only check that the six sites are still signed in. Candidate trip list into `data/trips/`, uncommitted, for Todd to confirm.
 4. Port session (Sonnet): works through the checklist, one PR per component. Todd merges.
 
-**Before go:** the scaffold's Vercel preview check needs a Vercel project for this repo, and none exists yet. Todd links it, or says Claude may create it. Review notes for the scaffold are in `docs/plan.md` Phase 1.
+**Vercel:** project `van-build` (team todd-heckelers-projects) is created and connected to `theckeler/van-build` on 12/2 (Agreed (Todd), created by Claude through the CLI after the MCP returned a 403). The framework is unset (static) until the scaffold switches it to Next.js. Deployment protection is on for the default `.vercel.app` URLs, so previews need a Vercel login. Review notes for the scaffold are in `docs/plan.md` Phase 1.
 
 **Open questions for Todd:**
 - Site name and domain.
