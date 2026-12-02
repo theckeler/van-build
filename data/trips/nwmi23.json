@@ -1,0 +1,41 @@
+{
+  "slug": "nwmi23",
+  "name": "NW Michigan Bikepacking",
+  "when": "September 2023",
+  "note": "Six days on loaded bikes over the North Country Trail, sandy two tracks and the lakeshore along M-22.",
+  "isTrip": true,
+  "vanTrip": false,
+  "tag": "Bikepacking",
+  "cover": "nwmi23-13",
+  "states": ["MI"],
+  "nightsOut": null,
+  "where": [
+    { "trailSystem": "North Country Trail", "town": "Manistee National Forest", "state": "MI", "area": [-86.0, 44.2] },
+    { "trailSystem": "Sleeping Bear Dunes National Lakeshore", "town": "Leelanau County", "state": "MI", "area": [-86.0, 44.9] }
+  ],
+  "stats": { "ridden": 211, "hiked": 0, "paddled": 0, "unit": "mi", "ascentFt": 15682, "packBaseLb": 6.27, "packListUrl": "https://lighterpack.com/r/f4gdjo" },
+  "sources": ["garmin", "amazon-photos", "gaia", "lighterpack"],
+  "confirmedByTodd": true,
+  "photos": [
+    { "file": "nwmi23-01", "caption": "Loaded bike on the singletrack" },
+    { "file": "nwmi23-02", "caption": "Leaning on a tree mid climb" },
+    { "file": "nwmi23-03", "caption": "Lake through the trees" },
+    { "file": "nwmi23-04", "caption": "Moonlight on the water" },
+    { "file": "nwmi23-05", "caption": "Sandy two track" },
+    { "file": "nwmi23-06", "caption": "Two tents and a picnic table" },
+    { "file": "nwmi23-07", "caption": "Blue blazes in the pines" },
+    { "file": "nwmi23-08", "caption": "Two loaded bikes by the river" },
+    { "file": "nwmi23-09", "caption": "Deep sand" },
+    { "file": "nwmi23-10", "caption": "Lake access break" },
+    { "file": "nwmi23-11", "caption": "Long shadow on the bridge" },
+    { "file": "nwmi23-12", "caption": "M-22 junction" },
+    { "file": "nwmi23-13", "caption": "Sleeping Bear Dunes National Lakeshore" },
+    { "file": "nwmi23-15", "caption": "Bikes below the dune" },
+    { "file": "nwmi23-17", "caption": "Rain on the road" },
+    { "file": "nwmi23-18", "caption": "Out on the wet pier" },
+    { "file": "nwmi23-19", "caption": "Lakeshore road" },
+    { "file": "nwmi23-20", "caption": "Bike and a painted wall" }
+  ],
+  "writeup": "",
+  "howTheVanDid": ""
+}

@@ -9,10 +9,14 @@ export type TripData = {
   isTrip: boolean;
   vanTrip: boolean | null;
   tag: string | null;
+  /** Photo shown on the home page card. Defaults to the first photo. */
+  cover?: string;
   states: string[];
   nightsOut: number | null;
-  where: { trailSystem: string; town: string; state: string }[];
-  stats: { ridden: number; hiked: number; paddled: number; unit: string; ascentFt: number } | null;
+  /** area is a rough [lon, lat] of the public area, one decimal at most, for a map link. Never a camp, a track or a spot. */
+  where: { trailSystem: string; town: string; state: string; area?: number[] }[];
+  /** packBaseLb is pack weight without food and water. packListUrl is the shared gear list it came from. */
+  stats: { ridden: number; hiked: number; paddled: number; unit: string; ascentFt: number; packBaseLb?: number; packListUrl?: string } | null;
   sources: string[];
   confirmedByTodd: boolean;
   photos: PhotoData[];

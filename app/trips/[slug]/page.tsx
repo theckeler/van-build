@@ -42,8 +42,8 @@ export default async function TripPage(props: Props) {
       {/* A fixed top padding clears the bar, so nothing moves when its height is measured. */}
       <main className="px-(--pad) pt-24 pb-[clamp(40px,6vw,80px)]">
         <TripHeader name={name} when={when} note={note} />
-        <TripPhotos trip={{ slug, name, when, note, photos }} />
         <TripDetails trip={trip} />
+        <TripPhotos trip={{ slug, name, when, note, photos }} />
       </main>
     </>
   );

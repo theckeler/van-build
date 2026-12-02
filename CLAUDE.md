@@ -60,7 +60,7 @@ Other:
 - The van control panel repo (github.com/theckeler/van-control-panel) uses this same warm charcoal + orange as its dark theme (patch on branch `dark-orange-theme`, not yet pushed). Light mode there stays lime green.
 
 ## Components in the current site (see index.html, css/style.css, js/app.js)
-- Sticky top bar: fixed, transparent over the hero, solid once past it. Section links highlight the active section (orange). Short labels on mobile ("Build", "Next").
+- Sticky top bar: fixed, transparent over the hero, solid once past it. Section links highlight the active section (orange). In the Next build, phones get a hamburger and a drawer from the left in place of the inline links.
 - Hero: full-bleed photo (images/full/pg-05.jpg), dark scrim for text, bottom fades into the page background in both themes.
 - Build cards: 3-column grid (2 at <=900px, 1 at <=600px), orange headings, product names link out (new tab, rel=noopener, subtle orange underline). Control card has a GitHub icon in an orange circle, top right.
 - Control panel section: text + bullets + "Try the live demo" (https://van-control-panel.vercel.app/) and "View the code" buttons, demo screenshot (desktop crop, phone crop under 700px via <picture>).
@@ -76,8 +76,9 @@ Other:
 - Never mention installers or purchase history (public site).
 
 ## Privacy rules (hard)
-- Publish trail systems and towns only. Never campsites, dispersed spots, GPS tracks, exact coordinates or home location.
+- Publish trail systems and towns only. Never campsites, dispersed spots, GPS tracks, exact coordinates or home location. Map links may point at the rough centre of a public area (one decimal, county zoom), never taken from activity data.
 - Strip EXIF from every published image. Blur license plates on rear shots.
+- No photos of people: not Todd and not friends or riding partners. Legs, feet and hands with no face are fine. Never name friends in the repo or on the site.
 - Location shown only for trips away from home. The home area is never named on the site or in the repo.
 
 ## Photo pipeline (Python, PIL + pillow-heif)

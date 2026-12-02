@@ -1,4 +1,5 @@
-import { galleryTrips } from "@/data/trips";
+import { galleryTrips, trips } from "@/data/trips";
+import { Adventures } from "@/ui/Adventures";
 import { BuildCards } from "@/ui/BuildCards";
 import { ControlPanel } from "@/ui/ControlPanel";
 import { Gallery } from "@/ui/Gallery";
@@ -15,6 +16,7 @@ export default function Home() {
         <BuildCards />
         <ControlPanel />
         <WhatsNext />
+        <Adventures trips={trips} />
         <Gallery trips={galleryTrips} />
       </main>
     </>

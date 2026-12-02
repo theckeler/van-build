@@ -1,0 +1,28 @@
+{
+  "slug": "tn26",
+  "name": "Tennessee & Pisgah, NC",
+  "when": "September 2026",
+  "note": "Riding and hiking in the Tennessee mountains, then back into Pisgah.",
+  "isTrip": true,
+  "vanTrip": true,
+  "tag": null,
+  "cover": "tn26-03",
+  "states": ["TN", "NC"],
+  "nightsOut": null,
+  "where": [
+    { "trailSystem": "Carter County trails", "town": "Carter County", "state": "TN", "area": [-82.1, 36.3] },
+    { "trailSystem": "Pisgah National Forest", "town": "Henderson County", "state": "NC", "area": [-82.6, 35.3] }
+  ],
+  "stats": { "ridden": 40, "hiked": 3, "paddled": 0, "unit": "mi", "ascentFt": 6986 },
+  "sources": ["garmin", "ridewithgps", "amazon-photos"],
+  "confirmedByTodd": true,
+  "photos": [
+    { "file": "tn26-01", "caption": "Van in a mountain meadow" },
+    { "file": "tn26-02", "caption": "Back doors open in the evening sun" },
+    { "file": "tn26-03", "caption": "Lights on at dusk" },
+    { "file": "tn26-04", "caption": "Tent in the rhododendron" },
+    { "file": "tn26-05", "caption": "Low clouds in the valley" }
+  ],
+  "writeup": "",
+  "howTheVanDid": ""
+}
