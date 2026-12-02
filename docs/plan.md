@@ -1,0 +1,42 @@
+# Plan
+
+Work in this order. Check off as phases land.
+
+## Phase 1: Next.js rebuild (branch `next`)
+- [ ] Scaffold Next.js App Router + TypeScript + Tailwind, static export.
+- [ ] Port design tokens (light/dark, orange accent, Geist, shared `--pad` edge) into CSS variables + tailwind.config.
+- [ ] Port components: top bar, hero with fade, build cards, control panel section, What's next, gallery (masonry + lightbox + sticky trip titles), theme toggle.
+- [ ] Move trip data from `js/photos.js` + `js/ratios.js` into typed data files.
+- [ ] Match the current static site exactly (screenshot both, light and dark, desktop and 390px).
+- [ ] Deploy preview on Vercel, then merge to `main`.
+
+## Phase 2: Trip data from Todd's accounts, in Chrome
+How it works:
+1. Use Claude in Chrome (Todd's real Chrome). Open a new tab per site; do not reuse Todd's tabs.
+2. If a site shows a sign-in page, stop and ask Todd to sign in. Never type passwords, 2FA codes or solve CAPTCHAs.
+3. Read only. Ask before any download, export request, form submit or settings change.
+4. Go trip by trip: open the activities for the trip's date range, note sport, date, distance, elevation, trail system and nearest town.
+5. Write findings to `data/trips/<slug>.json` (or MDX). Never store GPS tracks, coordinates, campsite names or anything about the home area.
+6. Show Todd a per-trip summary to confirm before it goes on the site.
+
+Sites, in order:
+- [ ] Garmin Connect: rides, paddles, hikes, bikepacking. Main source of proof.
+- [ ] Ride with GPS: recorded rides and routes.
+- [ ] onX: recorded tracks and off-road roads (names only).
+- [ ] Gaia GPS and other planners: route names and context only, not proof.
+- [ ] LighterPack: gear lists per trip (profile URL from Todd).
+- [ ] Amazon Photos: more trip photos (run them through the photo pipeline).
+
+Trips to confirm: see `docs/trip-data-plan.md`.
+
+## Phase 3: Adventure features
+- [ ] Trip pages `/trips/[slug]`: photos, where, stats, write-up, "How the van did".
+- [ ] Home Adventures cards; pre-van trips tagged and smaller.
+- [ ] Stats row: van (trips, states, nights) and adventure (miles ridden, paddled, hiked).
+- [ ] State-level map (state dots only).
+- [ ] Trailhead FAQ.
+
+## Phase 4: Polish
+- [ ] Site name and domain.
+- [ ] Swap the control panel screenshot for the dark orange theme once that branch is merged.
+- [ ] Link from the consumedesign.com portfolio.

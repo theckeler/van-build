@@ -2,6 +2,8 @@
 
 Todd's 2023 Mercedes Sprinter 2500 AWD (VS30, 144" high roof) DIY overland build. This repo started as a single static page called "Sprinter Build Sheet" (plain HTML/CSS/JS in this folder, hosted as a Claude artifact). It is being rebuilt as a Next.js site that grows into an adventure site but stays van-focused.
 
+**Start with `docs/plan.md`.** It is the roadmap: Phase 1 Next.js rebuild, Phase 2 trip data gathered in Chrome from Todd's signed-in accounts (Garmin Connect first), Phase 3 trip pages and stats, Phase 4 polish.
+
 Todd is a senior front-end developer (React, TypeScript, Tailwind, design systems, WCAG). Skip basic explanations. He dislikes heavy use of em dashes in prose, so avoid them in copy and comments.
 
 ## Target stack
@@ -72,6 +74,7 @@ Trips in the gallery now (js/photos.js):
 Unconfirmed: Tsali & Pisgah May 2025, Land Between the Lakes, Michigan + Wisconsin ferry trip, NW Michigan bikepacking 2023.
 
 ## Docs
+- docs/plan.md: the roadmap and the Chrome sign-in workflow. Read first.
 - docs/trip-data-plan.md: sources, privacy and trips to verify for the trip pages.
 - docs/decisions.md: why the site is built the way it is.
 - docs/garage-bed-build.md: the next van build (garage + queen bed), parts and cut list.

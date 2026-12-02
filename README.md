@@ -39,6 +39,7 @@ Vercel: import the repo with no framework preset, then deploy.
 
 ## Docs
 
+- `docs/plan.md`: roadmap, phase by phase
 - `CLAUDE.md`: full handoff (stack, design tokens, build facts, privacy rules)
 - `docs/trip-data-plan.md`: plan for real trip data and trip pages
 - `docs/decisions.md`: decision log
