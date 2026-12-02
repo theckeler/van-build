@@ -26,3 +26,6 @@ export type PhotoData = { file: string; caption: string };
 export type Photo = PhotoData & { ratio: number };
 
 export type Trip = Omit<TripData, "photos"> & { photos: Photo[] };
+
+/** What the gallery needs from a trip. Other fields stay out of the page payload. */
+export type GalleryTrip = Pick<Trip, "slug" | "name" | "when" | "note" | "photos">;
