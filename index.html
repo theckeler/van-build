@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sprinter Build Sheet</title>
+  <meta name="description" content="A DIY overland build on a 2023 Mercedes Sprinter 2500 AWD: what's installed, what's next, and where it's been.">
+  <meta property="og:title" content="Sprinter Build Sheet">
+  <meta property="og:description" content="2023 Sprinter 2500 AWD, 144&quot; high roof. DIY overland build and trip gallery.">
+  <meta property="og:image" content="images/full/pg-05.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <script>try{var t=localStorage.getItem("theme");if(t==="light"||t==="dark")document.documentElement.dataset.theme=t}catch(e){}</script>
+  <link rel="stylesheet" href="css/style.css?v=20261202g">
+</head>
+<body>
+
+<div class="topbar" id="topbar">
+  <nav class="jump" aria-label="Sections">
+    <a href="#build"><span class="lg">The&nbsp;</span>build</a>
+    <a href="#panel">Panel</a>
+    <a href="#next"><span class="lg">What's&nbsp;</span>next</a>
+    <a href="#gallery">Gallery</a>
+  </nav>
+  <div class="theme" role="group" aria-label="Color theme" id="theme">
+    <button type="button" data-t="auto" aria-pressed="true">Auto</button>
+    <button type="button" data-t="light" aria-pressed="false">Light</button>
+    <button type="button" data-t="dark" aria-pressed="false">Dark</button>
+  </div>
+</div>
+
+<header class="hero">
+  <img class="hero-img" src="images/full/pg-05.jpg" alt="The van parked at a ridge overlook at sunset, Pisgah National Forest">
+  <div class="hero-text">
+    <p class="kicker">DIY overland build</p>
+    <h1>2023 Sprinter 2500 AWD</h1>
+    <p class="sub">VS30 · 144&quot; wheelbase · High roof</p>
+    <p class="lede">Built for mountain bike and kayak trips and self-sufficient dispersed camping around the Midwest and Northeast. Everything below is installed unless noted.</p>
+  </div>
+</header>
+
+<main>
+  <section class="band" id="build">
+    <h2>What's installed</h2>
+    <div class="specs">
+      <article>
+        <h3>Suspension, wheels &amp; tires</h3>
+        <ul>
+          <li><a href="https://www.agileoffroad.com/sprinter-rip-kits/" target="_blank" rel="noopener">Agile Off-Road RIP Kit</a> with Bilstein B6</li>
+          <li><a href="https://agileoffroad.com/product/sprinter-rear-differential-cover/" target="_blank" rel="noopener">Agile rear differential cover</a></li>
+          <li><a href="https://agileoffroad.com/products/2023-awd-sprinter-skid-plate" target="_blank" rel="noopener">Agile Off-Road full skid plate</a>, in orange</li>
+          <li>Black Rhino Overland wheel and tire package</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Exterior</h3>
+        <ul>
+          <li><a href="https://owlvans.com/products/sprinter-side-ladder-owl" target="_blank" rel="noopener">Owl Vans side ladder</a></li>
+          <li>Roambuilt side steps</li>
+          <li>Nilight LED light bar</li>
+          <li>Orange accents: ditch lights, steps, badge, recovery shackle</li>
+          <li><a href="https://www.bestbuy.com/site/6455652.p" target="_blank" rel="noopener">Garmin PowerSwitch</a> for aux lighting and accessories</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Roof</h3>
+        <ul>
+          <li>White Top Adventures rack, crossbars and deck panels</li>
+          <li><a href="https://www.renogy.com/products/200w-n-type-high-efficiency-solar-panel" target="_blank" rel="noopener">Renogy 200W ShadowFlux solar</a></li>
+          <li>Starlink Mini</li>
+          <li><a href="https://maxxair.com/Products/fans/maxxfan-deluxe-00-07500K" target="_blank" rel="noopener">Maxxfan Deluxe</a></li>
+        </ul>
+      </article>
+      <article>
+        <h3>Interior &amp; rear doors</h3>
+        <ul>
+          <li><a href="https://www.dometic.com/product/cfx2-28-electric-cooler-97000040395" target="_blank" rel="noopener">Dometic CFX2 28L fridge</a></li>
+          <li>12V USB-C PD outlets</li>
+          <li>Floor L-track (working, but not permanently mounted yet)</li>
+          <li><a href="https://thevanmart.com/products/sprinter-rear-door-molle-panel" target="_blank" rel="noopener">White Top Adventures MOLLE panel</a></li>
+          <li>White Top Adventures upper storage panels</li>
+        </ul>
+      </article>
+      <article>
+        <h3>Power</h3>
+        <ul>
+          <li>Power Queen LiFePO4 house battery</li>
+          <li>Victron SmartSolar MPPT</li>
+          <li>Victron Blue Smart IP22 shore charger</li>
+          <li><a href="https://www.westmarine.com/victron-victron-energy-orion-tr-12-12-30a-360w-isolated-dc-dc-converter-21362595.html" target="_blank" rel="noopener">Victron Orion-Tr 30A DC-DC</a>, auto-triggered when the engine runs</li>
+          <li>Blue Sea distribution, Anderson SB50 throughout</li>
+        </ul>
+      </article>
+      <article class="wide">
+        <h3>Control &amp; automation</h3>
+        <ul>
+          <li>Self-hosted <a href="https://github.com/theckeler/van-control-panel" target="_blank" rel="noopener">control panel app</a> (React + FastAPI) on a Raspberry Pi 4B</li>
+          <li>Four <a href="https://us.shelly.com/products/shelly-1-gen4-ul-certified" target="_blank" rel="noopener">Shelly 1 Gen4</a> smart relays: fan, lights, USB, spare</li>
+          <li>Shelly BLU RC Button 4 for physical Bluetooth control</li>
+        </ul>
+        <a class="repo" href="https://github.com/theckeler/van-control-panel" target="_blank" rel="noopener" aria-label="View the control panel code on GitHub" title="View the code on GitHub"><svg viewBox="0 0 16 16" width="22" height="22" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg></a>
+      </article>
+    </div>
+  </section>
+
+  <section class="band alt" id="panel">
+    <div class="panel">
+      <div class="panel-text">
+        <h2>Control panel</h2>
+        <p class="panel-lede">A dashboard I built for the van. It runs on a Raspberry Pi 4B in the electrical cabinet and works from my phone, in the van or from anywhere.</p>
+        <ul>
+          <li>Live battery charge, voltage and temperature, read straight from the battery over Bluetooth</li>
+          <li>Solar and charging status from the Victron gear</li>
+          <li>Tap to switch circuits, or use the physical Bluetooth button</li>
+          <li>Storage, camp, trail and in-town modes</li>
+          <li>Starlink and fridge status, battery history, and interior and exterior cameras</li>
+          <li>Everything runs locally: no cloud, no vendor accounts, no subscriptions</li>
+        </ul>
+        <div class="panel-links">
+          <a class="btn" href="https://van-control-panel.vercel.app/" target="_blank" rel="noopener">Try the live demo</a>
+          <a class="btn ghost" href="https://github.com/theckeler/van-control-panel" target="_blank" rel="noopener">View the code</a>
+        </div>
+        <p class="panel-note">The demo runs on simulated data, so it never touches the real van.</p>
+      </div>
+      <a class="panel-shot" href="https://van-control-panel.vercel.app/" target="_blank" rel="noopener" aria-label="Open the live demo">
+        <picture>
+          <source media="(max-width: 700px)" srcset="images/panel/dashboard-phone.webp">
+          <img src="images/panel/dashboard.webp" alt="The control panel dashboard showing battery charge, circuits, charging and devices, on demo data" loading="lazy" width="1082" height="840">
+        </picture>
+      </a>
+    </div>
+  </section>
+
+  <section class="band" id="next">
+    <h2>What's next</h2>
+    <ol class="next">
+      <li><strong>Rear garage and bed.</strong> Flatline bike tray on the driver side, Canyon Cargo tray on the passenger side, 80/20 side cabinets and a queen bed platform above.</li>
+      <li><strong>Walls and ceiling.</strong> Insulation, panels and a wall and ceiling mounting system.</li>
+      <li><strong>Victron Orion XS 50A.</strong> Replacing the Orion-Tr 30A.</li>
+      <li><strong>Owl Vans Adax Pro bumper</strong> with a winch.</li>
+      <li><strong>More battery.</strong> Expanding toward dual 280Ah in parallel.</li>
+      <li><strong>Dometic RTX 2000</strong> rooftop AC, long term.</li>
+    </ol>
+  </section>
+
+  <section class="band" id="gallery">
+    <div class="gal-head">
+      <h2>Where it's been</h2>
+      <div class="filters" role="group" aria-label="Filter by trip" id="filters"></div>
+    </div>
+    <div id="trips"></div>
+  </section>
+</main>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="Photo viewer" hidden>
+  <button class="lb-btn lb-close" id="lbClose" aria-label="Close">×</button>
+  <button class="lb-btn lb-prev" id="lbPrev" aria-label="Previous photo">‹</button>
+  <figure>
+    <img id="lbImg" alt="">
+    <figcaption id="lbCap"></figcaption>
+  </figure>
+  <button class="lb-btn lb-next" id="lbNext" aria-label="Next photo">›</button>
+</div>
+
+<script src="js/ratios.js?v=20261202g"></script>
+<script src="js/photos.js?v=20261202g"></script>
+<script src="js/app.js?v=20261202g"></script>
+</body>
+</html>
