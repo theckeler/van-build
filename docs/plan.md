@@ -24,6 +24,63 @@ Scaffold notes from the 2026-12-02 review (Proposed, Claude):
 - [ ] Match the current static site exactly (screenshot both, light and dark, desktop and 390px).
 - [ ] Deploy preview on Vercel, then merge to `main`.
 
+### Component checklist (one PR each into `next`)
+Written 2026-12-02 for the port stage. Work top to bottom. Follow the entry literally; if something is not covered, copy what the static site does and note it in the PR.
+
+Rules for every entry:
+- One file per component under `ui/`. Root has `data-vb="<key>"` and class `vb-<key>`. Copy the shape of `ui/TopBar.tsx`.
+- Tailwind utilities in the markup, semantic tokens only (`app/globals.css`). No raw hex, no default palette classes (they are removed from the theme and will not compile).
+- Copy text exactly from `index.html`, unless the entry says otherwise. Build facts in `CLAUDE.md` win over `index.html`.
+- Breakpoints match the static CSS: `sm` 601px, `md` 701px, `lg` 901px, `xl` 1240px. A static `max-width: 600px` rule is the unprefixed style, with `sm:` restoring the wide one.
+- Section edge is `px-(--pad)`. `--pad` uses `100%`, so the padded element must be full width. Never put it inside a narrower parent.
+- Server component by default. `"use client"` only where the entry says so.
+- Tap targets at least 44px even where the static site is smaller. This is the one allowed visual difference, plus the differences each entry names.
+- Replace the matching placeholder in `app/page.tsx` and keep the section `id`.
+
+Acceptance check for every entry:
+1. `npm run build` passes.
+2. `npm run shots` captures static and Next at 1280x800 and 390x844, light and dark, into `.shots/` (untracked). Compare the pairs for the section: same text, order, columns, spacing, colors and edges.
+3. No horizontal scroll at 375px, 768px and 1280px. Every link and button is reachable by keyboard with a visible focus ring.
+4. `rg -n '#[0-9a-fA-F]{3,8}\b' ui app --glob '*.tsx'` finds no color values (in-page links such as `#build` are fine).
+
+- [ ] **1. Top bar + theme toggle** (`ui/TopBar.tsx`, `ui/ThemeToggle.tsx`, keys `top-bar`, `theme-toggle`). Built in the scaffold as the pattern, so check it, do not rebuild it.
+  - Source: `index.html` `.topbar`; `css/style.css` "Sticky top bar" plus the 600px and 420px blocks; `js/app.js` last two blocks.
+  - Check: transparent over the hero, solid once past it. Active section is filled orange. Labels are Build, Panel, Next, Gallery up to 600px and The build, Panel, What's next, Gallery above. Reload with Dark saved: no light flash. Works with localStorage blocked.
+  - Gotchas: the theme is set before paint by the inline script in `app/layout.tsx`, Auto means no `data-theme` attribute. The bar sets `--bar-h` on `<html>` for the sticky trip titles. It finds the hero through `[data-vb="hero"]`. A page with no hero gets a solid bar.
+- [ ] **2. Hero** (`ui/Hero.tsx`, key `hero`).
+  - Source: `index.html` `<header class="hero">`; `css/style.css` "Hero".
+  - Build: `next/image` with `fill`, `priority`, `sizes="100vw"`, src `/images/full/pg-05.jpg`, object position 60% 50%. Min height `min(86vh, 820px)`. Two overlays: the dark scrim, then the bottom fade into `bg` at `clamp(90px, 14vw, 180px)`. Kicker uses the `photo-accent` tokens. Use the `photo` and `scrim` tokens for text and overlays.
+  - Check: both themes fade into the page with no visible line at the bottom. Text is readable over the photo at 390px. Mobile LCP under 2.5s with real throttling.
+  - Gotchas: keep `data-vb="hero"` on the root or the top bar never goes transparent. The fade sits above the scrim and below the text. The fade overlaps the edge by 1px in the static site (`bottom: -1px`); this is an inset, not a margin, so it is allowed.
+- [ ] **3. Build cards** (`ui/BuildCards.tsx`, key `build-cards`; content in `data/build.ts`).
+  - Source: `index.html` `#build`; `css/style.css` "Specs".
+  - Build: typed array of `{ title, items, repoUrl? }`. An item is a list of parts, plain text or `{ text, href }`, so links inside a sentence survive. 1 column to 600px, 2 to 900px, 3 above, 14px gap. Section id `build`.
+  - Check: 6 cards, orange 23px headings, every link has `target="_blank" rel="noopener"` and the same URL as the static page. GitHub icon in an orange circle, top right of the Control card, with its `aria-label`, 44px instead of 38px.
+  - Gotchas: the static Control card says "fan, lights, USB, spare". `CLAUDE.md` is correct: "Four Shelly 1 Gen4 smart relays: USB, garage lights and two not assigned yet". The heading must not run under the icon at 390px. The `wide` class on the last card has no style, so drop it.
+- [ ] **4. Control panel section** (`ui/ControlPanel.tsx`, key `control-panel`).
+  - Source: `index.html` `#panel`; `css/style.css` "Control panel".
+  - Build: section id `panel`, `bg-surface`. Grid 5fr / 7fr above 900px, one column below. Plain `<picture>` with the phone webp at `max-width: 700px`, `loading="lazy"`, width 1082 and height 840. Buttons use `accent` and `accent-ink`.
+  - Check: phone crop at 390px (max 340px wide, centered), desktop crop at 1280px. Bullets are 5px orange dots. Both buttons at least 44px.
+  - Gotchas: `next/image` cannot swap crops, so use `<picture>`. The static button text is white in both themes and fails AA in dark; use `accent-ink`. Reserve the phone crop's own aspect ratio under 700px: put its real `width` and `height` on the `<source>`.
+- [ ] **5. What's next** (`ui/WhatsNext.tsx`, key `whats-next`; content in `data/next.ts`).
+  - Source: `index.html` `#next`; `css/style.css` "Next".
+  - Build: section id `next`, `<ol>` of 6, max width 860px, 10px gap, number chip 30px with `soft` background and `accent` text.
+  - Check: 6 items in the same order, bold lead-ins kept.
+  - Gotchas: keep the real `<ol>` and make the chips `aria-hidden` or CSS counters, so numbers are not read twice.
+- [ ] **6. Gallery** (split into four PRs if it grows; each can land alone). Section id `gallery`, data from `data/trips.ts`.
+  - **6a. Masonry** (`ui/Gallery.tsx`, `ui/Masonry.tsx`, `ui/PhotoTile.tsx`, keys `gallery`, `masonry`, `photo-tile`; client). Source: `js/app.js` "Trips + masonry columns" through "A photo that fails to load"; `css/style.css` `.rows`, `.col`, `.tile`. Columns 5 / 4 / 3 / 2 at 1240 / 900 / 640 / below (these are min-widths). Each photo goes in the shortest column, height added is `1 / ratio`. Gap 10px, 6px up to 600px. Thumbs from `/images/thumb/`, `loading="lazy"`.
+    - Gotchas: repack only when the column count changes, never on every resize. Use `matchMedia` listeners. Server render has no width: render 2 columns on the server and repack in a layout effect, and measure that CLS stays under 0.05. A failed image hides its tile; also check `img.complete && img.naturalWidth === 0` on mount, since the error can fire before hydration. Use `ratio` from the data, never a 1.333 default.
+  - **6b. Filters** (`ui/TripFilters.tsx`, key `trip-filters`). Source: `js/app.js` "Filters". Buttons with `aria-pressed`, first is "All trips", label is the trip name up to the first `:` then up to the first `,`. Filtering hides trips and limits lightbox stepping to visible photos.
+  - **6c. Sticky trip titles** (`ui/TripSection.tsx`, key `trip-section`). Source: `css/style.css` `.trip`, `.trip-head`, `.when`. `position: sticky; top: var(--bar-h)`.
+    - Gotchas: no ancestor may have `overflow: hidden` or `auto`, or sticky breaks (`overflow-x: clip` on body is fine). Title sits under the bar (z 4 against 6).
+  - **6d. Lightbox** (`ui/Lightbox.tsx`, key `lightbox`; client). Source: `js/app.js` "Lightbox" and "Swipe"; `css/style.css` "Lightbox". Use native `<dialog>` with `showModal()`. Arrow keys, Escape, swipe over 50px, click on the backdrop closes, focus returns to the tile, body scroll locked. Wraps at both ends. Caption is `caption · trip name up to ":", when`.
+  - Check: 92 tiles in total. Same column count as the static site at 390, 768, 1000 and 1280. Columns end close to even. Portrait photos are portrait. Lightbox works by keyboard only, with the prev, next and close buttons labelled.
+- [ ] **7. Trip pages** (`app/trips/[slug]/page.tsx`, plus `ui/TripHeader.tsx`, key `trip-header`). New, no static source. Last.
+  - Build: `generateStaticParams` from `trips` where `isTrip` is true (4 pages, not `build`), `dynamicParams = false`, `generateMetadata` with the trip name and note. Page is top bar, `h1` name, `when` chip, note, then the gallery's masonry and lightbox with that trip only. No hero.
+  - Render where, stats, write-up and "How the van did" only when the data has them and `confirmedByTodd` is true. Today none do, so those blocks do not appear. Do not write copy.
+  - Check: `out/trips/<slug>.html` exists for each trip. Screenshots light and dark at both sizes, no static pair to compare, so check against the gallery section's styling. No coordinates, campsites or home area anywhere in the output.
+  - Gotchas: static export needs `generateStaticParams`. Top bar links must become `/#build` and so on when off the home page: add an optional `base` prop (default `""`) to `TopBar`. `params` is a Promise in current Next.
+
 ## Phase 2: Trip data from Todd's accounts, in Chrome
 How it works:
 1. Use Claude in Chrome (Todd's real Chrome). Open a new tab per site; do not reuse Todd's tabs.
