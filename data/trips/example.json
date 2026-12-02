@@ -3,6 +3,8 @@
   "slug": "example-trip",
   "name": "Example Trip",
   "when": "October 2024",
+  "note": "One or two sentences shown under the trip title in the gallery.",
+  "isTrip": true,
   "vanTrip": true,
   "tag": null,
   "states": ["XX"],
@@ -13,7 +15,7 @@
   "stats": { "ridden": 0, "hiked": 0, "paddled": 0, "unit": "mi", "ascentFt": 0 },
   "sources": ["garmin"],
   "confirmedByTodd": false,
-  "photos": [],
+  "photos": [{ "file": "ex-01", "caption": "Example caption" }],
   "writeup": "",
   "howTheVanDid": ""
 }
