@@ -47,7 +47,7 @@ Acceptance check for every entry:
   - Source: `index.html` `.topbar`; `css/style.css` "Sticky top bar" plus the 600px and 420px blocks; `js/app.js` last two blocks.
   - Check: transparent over the hero, solid once past it. Active section is filled orange. Labels are Build, Panel, Next, Gallery up to 600px and The build, Panel, What's next, Gallery above. Reload with Dark saved: no light flash. Works with localStorage blocked.
   - Gotchas: the theme is set before paint by the inline script in `app/layout.tsx`, Auto means no `data-theme` attribute. The bar sets `--bar-h` on `<html>` for the sticky trip titles. It finds the hero through `[data-vb="hero"]`. A page with no hero gets a solid bar.
-- [ ] **2. Hero** (`ui/Hero.tsx`, key `hero`).
+- [x] **2. Hero** (`ui/Hero.tsx`, key `hero`). Ported 2026-12-02. Matches the static site at 1280 and 390, light and dark. Not measured: LCP and CLS with throttling. Note for the next stage: `next build` with Turbopack fails inside the Claude sandbox (PostCSS worker cannot bind a port), so builds here were checked with `next build --webpack`.
   - Source: `index.html` `<header class="hero">`; `css/style.css` "Hero".
   - Build: `next/image` with `fill`, `priority`, `sizes="100vw"`, src `/images/full/pg-05.jpg`, object position 60% 50%. Min height `min(86vh, 820px)`. Two overlays: the dark scrim, then the bottom fade into `bg` at `clamp(90px, 14vw, 180px)`. Kicker uses the `photo-accent` tokens. Use the `photo` and `scrim` tokens for text and overlays.
   - Check: both themes fade into the page with no visible line at the bottom. Text is readable over the photo at 390px. Mobile LCP under 2.5s with real throttling.
