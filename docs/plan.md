@@ -57,7 +57,7 @@ Acceptance check for every entry:
   - Build: typed array of `{ title, items, repoUrl? }`. An item is a list of parts, plain text or `{ text, href }`, so links inside a sentence survive. 1 column to 600px, 2 to 900px, 3 above, 14px gap. Section id `build`.
   - Check: 6 cards, orange 23px headings, every link has `target="_blank" rel="noopener"` and the same URL as the static page. GitHub icon in an orange circle, top right of the Control card, with its `aria-label`, 44px instead of 38px.
   - Gotchas: the static Control card says "fan, lights, USB, spare". `CLAUDE.md` is correct: "Four Shelly 1 Gen4 smart relays: USB, garage lights and two not assigned yet". The heading must not run under the icon at 390px. The `wide` class on the last card has no style, so drop it.
-- [ ] **4. Control panel section** (`ui/ControlPanel.tsx`, key `control-panel`).
+- [x] **4. Control panel section** (`ui/ControlPanel.tsx`, key `control-panel`). Ported 2026-12-02. Matches the static site at 1280 and 390. Copy lives in a const in the component file (no data file). The primary button uses `accent-ink`, so its text is dark in dark mode. Next stage: What's next, then the gallery.
   - Source: `index.html` `#panel`; `css/style.css` "Control panel".
   - Build: section id `panel`, `bg-surface`. Grid 5fr / 7fr above 900px, one column below. Plain `<picture>` with the phone webp at `max-width: 700px`, `loading="lazy"`, width 1082 and height 840. Buttons use `accent` and `accent-ink`.
   - Check: phone crop at 390px (max 340px wide, centered), desktop crop at 1280px. Bullets are 5px orange dots. Both buttons at least 44px.
