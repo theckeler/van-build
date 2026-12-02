@@ -4,10 +4,13 @@
 
 **Where it stands:** static site is live in the repo. Docs, plan and trip data schema are in place. Six sites (Garmin, Ride with GPS, onX, Gaia, LighterPack, Amazon Photos) were signed in on 12/2 for the trip data work. Nothing has been scaffolded yet.
 
-**Next, in order (Agreed (Todd), 2026-12-02):**
-1. Chrome data session (Sonnet): Phase 2 in `docs/plan.md`. Candidate trip list into `data/trips/`, uncommitted, for Todd to confirm.
-2. Scaffold session (Opus): `next` branch in its own worktree. Next.js + Tailwind static export, tokens, typed data, one finished component, a per-component checklist with acceptance checks, and a Vercel preview check. Local commits only.
-3. Port session (Sonnet): works through the checklist, one PR per component. Todd merges.
+**Next, in order (Agreed (Todd), 2026-12-02, reordered the same day to spend the heavy quota on design):**
+1. Scaffold session (Opus): `next` branch in its own worktree. Next.js + Tailwind static export, tokens, typed data, one finished component, a per-component checklist with acceptance checks, and a Vercel preview check. Local commits only.
+2. Todd clicks the free usage reset (Settings > Usage), before the Dec 10 5:00 PM EST promo deadline.
+3. Chrome data session (Sonnet): Phase 2 in `docs/plan.md`, after a quick read-only check that the six sites are still signed in. Candidate trip list into `data/trips/`, uncommitted, for Todd to confirm.
+4. Port session (Sonnet): works through the checklist, one PR per component. Todd merges.
+
+**Before go:** the scaffold's Vercel preview check needs a Vercel project for this repo, and none exists yet. Todd links it, or says Claude may create it. Review notes for the scaffold are in `docs/plan.md` Phase 1.
 
 **Open questions for Todd:**
 - Site name and domain.

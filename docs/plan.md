@@ -9,6 +9,15 @@ Work in this order. Check off as phases land.
 - [ ] Confirm the static export builds and previews on Vercel before porting components.
 - [ ] Write a per-component checklist here: source files, acceptance check (screenshots light and dark, desktop and 390px), gotchas (`--pad` edge, masonry repacks only when the column count changes). Build one finished component as the pattern. Follow the frontend conventions in `CLAUDE.md`.
 - [ ] Ship one component per PR. Todd merges.
+
+Scaffold notes from the 2026-12-02 review (Proposed, Claude):
+- **Vercel project.** None exists for van-build yet (the team has other van projects). Todd links the repo, or says Claude may create it, before the preview check can run.
+- **Fonts.** The static site loads Geist from Google Fonts. Self-host it (`next/font` or the `geist` package) to drop the third-party request and help LCP.
+- **Aspect ratios.** `js/ratios.js` has 92 entries, 83 of them 1.333 and 9 of them 0.75, which looks like a default, not measured values. Generate real ratios from the image files at build time and delete the hand-kept file, or tiles reserve the wrong space and CLS suffers. The file's header comment also says "justified rows", but the gallery is shortest-column masonry.
+- **Social image.** `og:image` is a relative path, which most scrapers ignore. Use an absolute URL via `metadataBase` (the domain is still an open question, so fall back to the Vercel URL).
+- **Theme flash.** Keep the inline head script that sets `data-theme` before paint, and add `suppressHydrationWarning` on `<html>`.
+- **Static export.** `/trips/[slug]` needs `generateStaticParams`. Use `images.unoptimized`, and avoid anything that needs a server. Give the hero image `priority`.
+- **`.gitignore`** only holds `.DS_Store`. Add `node_modules`, `.next`, `out`, `.vercel` and `.env*`.
 - [ ] Port design tokens (light/dark, orange accent, Geist, shared `--pad` edge) into CSS variables + tailwind.config.
 - [ ] Port components: top bar, hero with fade, build cards, control panel section, What's next, gallery (masonry + lightbox + sticky trip titles), theme toggle.
 - [ ] Move trip data from `js/photos.js` + `js/ratios.js` into typed data files.
