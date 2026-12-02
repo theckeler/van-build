@@ -52,7 +52,7 @@ export function ThemeToggle() {
           type="button"
           aria-pressed={theme === current}
           onClick={() => setTheme(theme)}
-          className="min-h-tap min-w-tap rounded-full px-1 text-[12px] font-medium sm:px-3 sm:text-[13px] aria-pressed:bg-accent aria-pressed:text-accent-ink"
+          className="min-h-tap min-w-tap rounded-full px-1 text-[12px] font-medium focus-visible:-outline-offset-4 focus-visible:outline-current sm:px-3 sm:text-[13px] aria-pressed:bg-accent aria-pressed:text-accent-ink"
         >
           {LABELS[theme]}
         </button>
