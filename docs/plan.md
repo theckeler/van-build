@@ -52,7 +52,7 @@ Acceptance check for every entry:
   - Build: `next/image` with `fill`, `priority`, `sizes="100vw"`, src `/images/full/pg-05.jpg`, object position 60% 50%. Min height `min(86vh, 820px)`. Two overlays: the dark scrim, then the bottom fade into `bg` at `clamp(90px, 14vw, 180px)`. Kicker uses the `photo-accent` tokens. Use the `photo` and `scrim` tokens for text and overlays.
   - Check: both themes fade into the page with no visible line at the bottom. Text is readable over the photo at 390px. Mobile LCP under 2.5s with real throttling.
   - Gotchas: keep `data-vb="hero"` on the root or the top bar never goes transparent. The fade sits above the scrim and below the text. The fade overlaps the edge by 1px in the static site (`bottom: -1px`); this is an inset, not a margin, so it is allowed.
-- [ ] **3. Build cards** (`ui/BuildCards.tsx`, key `build-cards`; content in `data/build.ts`).
+- [x] **3. Build cards** (`ui/BuildCards.tsx`, key `build-cards`; content in `data/build.ts`). Ported 2026-12-02. Matches the static site apart from the corrected relay line and the 44px icon. The Control card heading has `pr-14` so it clears the icon. Not measured: real phones.
   - Source: `index.html` `#build`; `css/style.css` "Specs".
   - Build: typed array of `{ title, items, repoUrl? }`. An item is a list of parts, plain text or `{ text, href }`, so links inside a sentence survive. 1 column to 600px, 2 to 900px, 3 above, 14px gap. Section id `build`.
   - Check: 6 cards, orange 23px headings, every link has `target="_blank" rel="noopener"` and the same URL as the static page. GitHub icon in an orange circle, top right of the Control card, with its `aria-label`, 44px instead of 38px.
