@@ -1,0 +1,36 @@
+{
+  "slug": "at",
+  "name": "Appalachian Trail section hike, GA to NC",
+  "when": "June 2024",
+  "note": "The van as shuttle and basecamp while it was still stock, then a week on foot north from Springer Mountain.",
+  "isTrip": true,
+  "vanTrip": false,
+  "tag": "On foot",
+  "cover": "at-07",
+  "states": ["GA", "NC"],
+  "nightsOut": null,
+  "where": [
+    { "trailSystem": "Appalachian Trail", "town": "Springer Mountain north through Gilmer, Union and Towns counties", "state": "GA", "area": [-84.1, 34.7] },
+    { "trailSystem": "Appalachian Trail", "town": "Winding Stair Gap, Macon County", "state": "NC", "area": [-83.5, 35.1] }
+  ],
+  "stats": { "ridden": 0, "hiked": 120, "paddled": 0, "unit": "mi", "ascentFt": 26876, "packBaseLb": 9.82, "packListUrl": "https://lighterpack.com/r/3o2p8b" },
+  "sources": ["garmin", "ridewithgps", "amazon-photos", "lighterpack"],
+  "confirmedByTodd": true,
+  "photos": [
+    { "file": "at-01", "caption": "Sunset drive south into the mountains" },
+    { "file": "at-02", "caption": "Stock van, the night before the start" },
+    { "file": "at-03", "caption": "Springer Mountain, the southern terminus" },
+    { "file": "at-04", "caption": "First light on the trail" },
+    { "file": "at-05", "caption": "Rock overlook in North Georgia" },
+    { "file": "at-06", "caption": "Shelter in the woods" },
+    { "file": "at-07", "caption": "Morning view from the ridge" },
+    { "file": "at-08", "caption": "Trail lunch with a view" },
+    { "file": "at-09", "caption": "Walking through the breezeway at Neels Gap" },
+    { "file": "at-10", "caption": "Inside a shelter loft" },
+    { "file": "at-11", "caption": "Fire tower climb" },
+    { "file": "at-12", "caption": "Sunrise above the clouds" },
+    { "file": "at-13", "caption": "Rock Gap Shelter junction" }
+  ],
+  "writeup": "",
+  "howTheVanDid": ""
+}

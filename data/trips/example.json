@@ -3,6 +3,8 @@
   "slug": "example-trip",
   "name": "Example Trip",
   "when": "October 2024",
+  "note": "One or two sentences shown under the trip title in the gallery.",
+  "isTrip": true,
   "vanTrip": true,
   "tag": null,
   "states": ["XX"],
@@ -10,10 +12,10 @@
   "where": [
     { "trailSystem": "Example Trail System", "town": "Example Town", "state": "XX" }
   ],
-  "stats": { "ridden": 0, "hiked": 0, "paddled": 0, "unit": "mi", "ascentFt": 0 },
+  "stats": { "ridden": 0, "hiked": 0, "paddled": 0, "unit": "mi", "ascentFt": 0, "packBaseLb": 0, "packListUrl": "https://lighterpack.com/r/example" },
   "sources": ["garmin"],
   "confirmedByTodd": false,
-  "photos": [],
+  "photos": [{ "file": "ex-01", "caption": "Example caption" }],
   "writeup": "",
   "howTheVanDid": ""
 }

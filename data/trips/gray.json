@@ -1,0 +1,29 @@
+{
+  "slug": "gray",
+  "name": "Grayson Highlands, VA",
+  "when": "March 2022",
+  "note": "Early spring on foot in the open highlands, before anything turned green.",
+  "isTrip": true,
+  "vanTrip": false,
+  "tag": "Pre-van",
+  "cover": "gray-04",
+  "states": ["VA"],
+  "nightsOut": null,
+  "where": [
+    { "trailSystem": "Grayson Highlands and Mount Rogers", "town": "Grayson County", "state": "VA", "area": [-81.5, 36.6] }
+  ],
+  "stats": null,
+  "sources": ["amazon-photos"],
+  "confirmedByTodd": true,
+  "photos": [
+    { "file": "gray-01", "caption": "Grazing in the bare woods" },
+    { "file": "gray-02", "caption": "Low sun through the trees" },
+    { "file": "gray-03", "caption": "Path across the open highlands" },
+    { "file": "gray-04", "caption": "Trail toward a wooded summit" },
+    { "file": "gray-05", "caption": "Dry grass and blue ridges" },
+    { "file": "gray-06", "caption": "Appalachian Trail sign" },
+    { "file": "gray-07", "caption": "Rocks below the summit" }
+  ],
+  "writeup": "",
+  "howTheVanDid": ""
+}

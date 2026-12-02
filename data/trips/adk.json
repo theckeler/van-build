@@ -1,0 +1,34 @@
+{
+  "slug": "adk",
+  "name": "Adirondacks, NY",
+  "when": "Summer 2025",
+  "note": "Kayak, bike and lakeside camps, with the DIY bed build looking out the back doors.",
+  "isTrip": true,
+  "vanTrip": true,
+  "tag": null,
+  "cover": "adk-09",
+  "states": ["NY"],
+  "nightsOut": null,
+  "where": [
+    { "trailSystem": "Adirondack Park", "town": "Santa Clara", "state": "NY", "area": [-74.4, 44.4] },
+    { "trailSystem": "Adirondack Park", "town": "Piercefield", "state": "NY", "area": [-74.6, 44.2] }
+  ],
+  "stats": { "ridden": 16, "hiked": 0, "paddled": 16, "unit": "mi", "ascentFt": 608 },
+  "sources": ["garmin", "ridewithgps"],
+  "confirmedByTodd": true,
+  "photos": [
+    { "file": "adk-01", "caption": "Lakeside camp with the kayak and bike" },
+    { "file": "adk-02", "caption": "Paddling out from camp" },
+    { "file": "adk-03", "caption": "Morning on the stone bridge" },
+    { "file": "adk-04", "caption": "Camp spot seen from the water" },
+    { "file": "adk-05", "caption": "The bed build with a lake view" },
+    { "file": "adk-06", "caption": "Evening on the lake" },
+    { "file": "adk-07", "caption": "Waking up to the lake through the back doors" },
+    { "file": "adk-08", "caption": "Reeds and reflections at dusk" },
+    { "file": "adk-09", "caption": "Golden hour on the stone bridge" },
+    { "file": "adk-10", "caption": "Phantom roadside stop" },
+    { "file": "adk-11", "caption": "Wooded site #8" }
+  ],
+  "writeup": "",
+  "howTheVanDid": ""
+}

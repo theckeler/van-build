@@ -1,0 +1,32 @@
+{
+  "slug": "build",
+  "name": "Build progress",
+  "when": "2024 to 2026",
+  "note": "Everything built in the driveway: the bed and garage framing, the front cabinet, and the electrical wall.",
+  "isTrip": false,
+  "vanTrip": null,
+  "tag": null,
+  "states": [],
+  "nightsOut": null,
+  "where": [],
+  "stats": null,
+  "sources": [],
+  "confirmedByTodd": false,
+  "photos": [
+    { "file": "b-01", "caption": "Day one: framing the bed platform" },
+    { "file": "b-02", "caption": "Bed frame taking shape" },
+    { "file": "b-03", "caption": "Storage built in under the bed" },
+    { "file": "b-04", "caption": "Bed platform done" },
+    { "file": "b-05", "caption": "Bed and garage, June 2024" },
+    { "file": "b-06", "caption": "Bikes riding under the bed" },
+    { "file": "b-07", "caption": "Front cabinet and table top" },
+    { "file": "b-08", "caption": "Rear garage with the kayak loaded" },
+    { "file": "b-09", "caption": "Electrical wall going in" },
+    { "file": "b-10", "caption": "House battery and Victron gear" },
+    { "file": "b-11", "caption": "Power panel wired up" },
+    { "file": "b-12", "caption": "Electrical wall finished" },
+    { "file": "b-13", "caption": "Out in Ohio farm country, August 2026" }
+  ],
+  "writeup": "",
+  "howTheVanDid": ""
+}
