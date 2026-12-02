@@ -62,7 +62,7 @@ Acceptance check for every entry:
   - Build: section id `panel`, `bg-surface`. Grid 5fr / 7fr above 900px, one column below. Plain `<picture>` with the phone webp at `max-width: 700px`, `loading="lazy"`, width 1082 and height 840. Buttons use `accent` and `accent-ink`.
   - Check: phone crop at 390px (max 340px wide, centered), desktop crop at 1280px. Bullets are 5px orange dots. Both buttons at least 44px.
   - Gotchas: `next/image` cannot swap crops, so use `<picture>`. The static button text is white in both themes and fails AA in dark; use `accent-ink`. Reserve the phone crop's own aspect ratio under 700px: put its real `width` and `height` on the `<source>`.
-- [ ] **5. What's next** (`ui/WhatsNext.tsx`, key `whats-next`; content in `data/next.ts`).
+- [x] **5. What's next** (`ui/WhatsNext.tsx`, key `whats-next`; content in `data/next.ts`). Ported 2026-12-02. Text, boxes and colors measured identical to the static site at 375, 390, 768 and 1280, light and dark. Next batch: `npm ci` may need `--cache "$TMPDIR/npm-cache"` in the sandbox.
   - Source: `index.html` `#next`; `css/style.css` "Next".
   - Build: section id `next`, `<ol>` of 6, max width 860px, 10px gap, number chip 30px with `soft` background and `accent` text.
   - Check: 6 items in the same order, bold lead-ins kept.
