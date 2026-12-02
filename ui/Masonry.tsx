@@ -11,6 +11,18 @@ const COLUMN_QUERIES = [
   { query: "(min-width: 640px)", columns: 3 },
 ];
 
+/**
+ * Until the width is known, wide screens keep the 2 column layout unseen, so the repack is not a visible shift
+ * (opening /#gallery scored 0.39 without this). The timed reveal covers a script bundle that never arrives.
+ * Phones and pages without scripting show the columns at once.
+ */
+const HIDE_UNTIL_MEASURED = `
+@media (scripting: enabled) and (min-width: 640px) {
+  .vb-masonry[data-unmeasured] { visibility: hidden; animation: vb-masonry-reveal 0s linear 3s forwards; }
+}
+@keyframes vb-masonry-reveal { to { visibility: visible; } }
+`;
+
 /** The server has no width, so it renders this many. */
 const BASE_COLUMNS = 2;
 
@@ -55,12 +67,12 @@ export function Masonry({ photos, startIndex = 0, onOpen }: Props) {
   return (
     <div
       data-vb="masonry"
-      // Until the width is known, wide screens keep the 2 column layout unseen, so the repack is not a visible
-      // shift (opening /#gallery scored 0.39 without this). Phones and pages without scripting show it at once.
-      className={`vb-masonry flex items-start gap-1.5 sm:gap-2.5 ${
-        measured ? "" : "[@media(scripting:enabled)_and_(min-width:640px)]:invisible"
-      }`}
+      data-unmeasured={measured ? undefined : ""}
+      className="vb-masonry flex items-start gap-1.5 sm:gap-2.5"
     >
+      <style href="vb-masonry" precedence="default">
+        {HIDE_UNTIL_MEASURED}
+      </style>
       {pack(photos, count).map((items, column) => (
         <div key={column} className="flex flex-1 flex-col gap-1.5 sm:gap-2.5">
           {items.map(({ photo, at }) => (
