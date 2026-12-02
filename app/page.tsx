@@ -1,3 +1,9 @@
+import { ThemeToggle } from "@/ui/ThemeToggle";
+
 export default function Home() {
-  return <main>Sprinter Build Sheet</main>;
+  return (
+    <main className="px-(--pad)">
+      <ThemeToggle />
+    </main>
+  );
 }
