@@ -36,3 +36,10 @@ Every photo has its EXIF data stripped (no GPS or dates) and license plates blur
 
 GitHub Pages: Settings → Pages → Deploy from branch → `main` / root.
 Vercel: import the repo with no framework preset, then deploy.
+
+## Docs
+
+- `CLAUDE.md`: full handoff (stack, design tokens, build facts, privacy rules)
+- `docs/trip-data-plan.md`: plan for real trip data and trip pages
+- `docs/decisions.md`: decision log
+- `docs/garage-bed-build.md`: next build, garage and queen bed frame

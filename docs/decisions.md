@@ -1,0 +1,10 @@
+# Decisions
+
+Short log of choices made for this site, newest last.
+
+- **Static first.** Started as one HTML page with a masonry gallery, light and dark themes, and an orange accent matching Todd's other recent builds.
+- **Public site, public repo.** No purchase history or installer names. Photos EXIF-stripped and plates blurred. Git history was restarted from one clean commit before going public so earlier photo versions never ship.
+- **Grow into an adventure site, van-focused.** Van trips lead, trip pages carry a "How the van did" section, pre-van trips are tagged and secondary.
+- **Next.js App Router + Tailwind, static export, on Vercel.** Todd's preferred stack, already on Vercel, preview deploys per branch. The repo on GitHub is the portfolio piece; Vercel hosts the site.
+- **Control panel shares the palette.** Its dark theme uses this site's warm charcoal and orange; its light theme keeps lime green.
+- **Real data over plans.** Trip stops and stats come from recorded activities (Garmin Connect, Ride with GPS, onX), browsed directly. Apple Notes itineraries are context only.

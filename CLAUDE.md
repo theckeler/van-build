@@ -71,6 +71,11 @@ Trips in the gallery now (js/photos.js):
 - Appalachian Trail section hike, GA to NC (June 2024)
 Unconfirmed: Tsali & Pisgah May 2025, Land Between the Lakes, Michigan + Wisconsin ferry trip, NW Michigan bikepacking 2023.
 
+## Docs
+- docs/trip-data-plan.md: sources, privacy and trips to verify for the trip pages.
+- docs/decisions.md: why the site is built the way it is.
+- docs/garage-bed-build.md: the next van build (garage + queen bed), parts and cut list.
+
 ## Open questions
 - Site name now that it is more than a build sheet (and a domain).
 - Trip write-ups: Todd drafts, or Claude drafts from data for Todd to edit.
