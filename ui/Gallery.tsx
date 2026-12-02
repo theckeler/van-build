@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import type { GalleryTrip } from "@/data/types";
+import { Lightbox, toSlides } from "./Lightbox";
 import { ALL_TRIPS, TripFilters } from "./TripFilters";
 import { TripSection } from "./TripSection";
 
@@ -19,6 +20,12 @@ function withStartIndex(trips: GalleryTrip[]) {
 
 export function Gallery({ trips }: { trips: GalleryTrip[] }) {
   const [selected, setSelected] = useState(ALL_TRIPS);
+  const [openedAt, setOpenedAt] = useState<number | null>(null);
+  const sections = withStartIndex(trips);
+  const isShown = (slug: string) => selected === ALL_TRIPS || selected === slug;
+  const slides = sections
+    .filter(({ trip }) => isShown(trip.slug))
+    .flatMap(({ trip, startIndex }) => toSlides(trip, startIndex));
 
   return (
     <section data-vb="gallery" id="gallery" className="vb-gallery px-(--pad) py-[clamp(40px,6vw,80px)]">
@@ -26,15 +33,19 @@ export function Gallery({ trips }: { trips: GalleryTrip[] }) {
         <h2>{HEADING}</h2>
         <TripFilters trips={trips} selected={selected} onSelect={setSelected} />
       </div>
-      {withStartIndex(trips).map(({ trip, startIndex }) => (
+      {sections.map(({ trip, startIndex }) => (
         // Hidden rather than removed, so photo indexes stay put and nothing repacks or reloads.
         <TripSection
           key={trip.slug}
           trip={trip}
           startIndex={startIndex}
-          hidden={selected !== ALL_TRIPS && selected !== trip.slug}
+          hidden={!isShown(trip.slug)}
+          onOpen={setOpenedAt}
         />
       ))}
+      {openedAt !== null && (
+        <Lightbox slides={slides} openedAt={openedAt} onClose={() => setOpenedAt(null)} />
+      )}
     </section>
   );
 }
