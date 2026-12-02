@@ -19,6 +19,8 @@ One entry per working session, newest last. Held while work is in progress and f
 - Rubber-ducked the plan and code, and wrote the findings into `docs/plan.md` for the scaffold.
 - Created the Vercel project `van-build` and connected it to the GitHub repo. The first production deploy reached READY.
 - Agreed a session chain with Todd: scaffold on Opus, then his free usage reset, then Chrome data and the port on Sonnet.
+- Read the account usage before starting: 91% of the weekly limit and 67% of the 5-hour window. Moved the start to after the 10:00 AM EST weekly reset, and changed the chain from one continuous run to staged runs with a check-in after each stage (scaffold alone, port in batches of 2 to 3 components, Chrome data last and time-boxed).
+- Added van-build to the AI workspace playbook (`projects.md`, status, decisions, log), left uncommitted there per its rule. Its checkout was one commit behind, and the sandbox blocked a fast-forward half-way, so the tree was stashed and fast-forwarded instead.
 
 **Found**
 - **Imported routes.** Some Ride with GPS routes are imports from other users (one carried another user's email as the author). A route is a plan, not proof, so only recorded activities and photos count, and another user's content is never used. This is now a rule in `docs/plan.md`.
@@ -27,6 +29,7 @@ One entry per working session, newest last. Held while work is in progress and f
 - **Other scaffold notes:** Geist loads from Google Fonts (self-host it), `og:image` is a relative path, and `.gitignore` held only `.DS_Store`.
 - **A 403 from the Vercel MCP.** It could not create the project, so the CLI did it instead. The sandbox blocked the CLI's network call, so those commands ran outside it with Todd's go-ahead.
 - **Order change.** The first plan put the Chrome data session first. It was reordered the same day because the page reads are token-heavy and the heavy-model quota is better spent on design.
+- **Token cost is the planning constraint.** The biggest cost is the Chrome page reads (one LighterPack read alone was tens of thousands of tokens of gear text), then the Opus scaffold, then the port, then screenshot comparisons. That is why Chrome data goes last and is time-boxed.
 - Todd relaxed two earlier worries: ballpark prices in the garage doc are fine, and client names in git history are not a concern.
 
 **Not checked**
@@ -35,4 +38,4 @@ One entry per working session, newest last. Held while work is in progress and f
 - License plate blur on the rear photos. The privacy scan cannot check it.
 - That the sessions in the chain hand off cleanly. None has started yet.
 
-**Next:** Todd says go. Scaffold session on Opus (a `next` branch in its own worktree), then the usage reset, then the Chrome data session and the port on Sonnet.
+**Next:** Todd says go after the 10:00 AM EST reset. Scaffold session on Opus alone (a `next` branch in its own worktree), a check-in with the usage numbers, then the port in batches on Sonnet, then the time-boxed Chrome data session.
