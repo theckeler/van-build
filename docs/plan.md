@@ -6,9 +6,9 @@ Work in this order. Check off as phases land.
 
 ## Phase 1: Next.js rebuild (branch `next`)
 - [x] Scaffold Next.js App Router + TypeScript + Tailwind, static export. Record the Tailwind version choice in `docs/decisions.md`.
-- [ ] Confirm the static export builds and previews on Vercel before porting components.
+- [x] Confirm the static export builds and previews on Vercel before porting components.
 - [x] Write a per-component checklist here: source files, acceptance check (screenshots light and dark, desktop and 390px), gotchas (`--pad` edge, masonry repacks only when the column count changes). Build one finished component as the pattern. Follow the frontend conventions in `CLAUDE.md`.
-- [ ] Ship one component per PR. Todd merges.
+- [x] Ship one component per PR. Todd merges.
 
 Scaffold notes from the 2026-12-02 review (Proposed, Claude):
 - **Vercel project.** None exists for van-build yet (the team has other van projects). Todd links the repo, or says Claude may create it, before the preview check can run.
@@ -19,10 +19,20 @@ Scaffold notes from the 2026-12-02 review (Proposed, Claude):
 - **Static export.** `/trips/[slug]` needs `generateStaticParams`. Use `images.unoptimized`, and avoid anything that needs a server. Give the hero image `priority`.
 - **`.gitignore`** only holds `.DS_Store`. Add `node_modules`, `.next`, `out`, `.vercel` and `.env*`.
 - [x] Port design tokens (light/dark, orange accent, Geist, shared `--pad` edge) into CSS variables + tailwind.config.
-- [ ] Port components: top bar, hero with fade, build cards, control panel section, What's next, gallery (masonry + lightbox + sticky trip titles), theme toggle.
+- [x] Port components: top bar, hero with fade, build cards, control panel section, What's next, gallery (masonry + lightbox + sticky trip titles), theme toggle.
 - [x] Move trip data from `js/photos.js` + `js/ratios.js` into typed data files.
 - [ ] Match the current static site exactly (screenshot both, light and dark, desktop and 390px).
 - [ ] Deploy preview on Vercel, then merge to `main`.
+
+### Pre-launch fixes (from the 2026-12-02 check of `next`)
+- [x] Blur readable license plates in `pg-09`, `pg-11` and `mi-11` (PRs #12 and #13, merged).
+- [ ] Home page mobile LCP from 4.73s to under 2.5s. Responsive hero variants with a portrait phone crop in AVIF or WebP, near 60 to 80KB, with `srcset` or `<picture>` and a high priority preload. An 800px, 117KB test copy still measured 2.95s, so measure again after.
+- [ ] Contrast: "View the code" is 4.39 in light theme. Top bar links over the hero dip to 4.0, so raise the chip fill from `bg-scrim/35` to about `/50`.
+- [ ] Smaller thumbnails (about 400px) with `srcset` and `sizes`. Photos take about 9s to finish on a throttled phone connection.
+- [ ] Gallery tab order runs down columns. Fix with grid row spans or record it as accepted.
+- [ ] `scroll-margin-top` on photo tiles so sticky titles do not cover a focused tile.
+- [ ] 12 inline product links are 21px tall. Pad them or record the exception.
+- [ ] Add `app/not-found.tsx`, a skip link and optionally a live status for the gallery filter.
 
 ### Component checklist (one PR each into `next`)
 Written 2026-12-02 for the port stage. Work top to bottom. Follow the entry literally; if something is not covered, copy what the static site does and note it in the PR.
@@ -116,9 +126,10 @@ Sites, in order:
 Trips to confirm: see `docs/trip-data-plan.md`.
 
 ## Phase 3: Adventure features
-- [ ] Trip pages `/trips/[slug]`: photos, where, stats, write-up, "How the van did".
-- [ ] Home Adventures cards; pre-van trips tagged and smaller.
+- [ ] Trip pages `/trips/[slug]`: photos, where, stats, write-up, "How the van did". Ten pages have photos, where and stats (2026-12-02). Write-ups and "How the van did" are empty.
+- [x] Home Adventures cards; pre-van trips tagged and smaller.
 - [ ] Stats row: van (trips, states, nights) and adventure (miles ridden, paddled, hiked).
+- [ ] Schematic map on each trip page: a drawn SVG from `where[].area`, places in the order visited, with labels. Same idea as a hand drawn loop map. No tracks, camps or map tiles. Todd added it on 2026-12-02.
 - [ ] State-level map (state dots only).
 - [ ] Trailhead FAQ.
 

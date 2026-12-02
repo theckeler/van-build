@@ -1,0 +1,30 @@
+{
+  "slug": "roan",
+  "name": "Roan Highlands, TN & NC",
+  "when": "October 2020",
+  "note": "Fall on the balds, back and forth across the state line.",
+  "isTrip": true,
+  "vanTrip": false,
+  "tag": "Pre-van",
+  "cover": "roan-02",
+  "states": ["TN", "NC"],
+  "nightsOut": null,
+  "where": [
+    { "trailSystem": "Roan Highlands", "town": "Roan Mountain", "state": "TN", "area": [-82.1, 36.1] }
+  ],
+  "stats": { "ridden": 0, "hiked": 0, "paddled": 0, "unit": "mi", "ascentFt": 0, "packBaseLb": 9.09, "packListUrl": "https://lighterpack.com/r/a0if1d" },
+  "sources": ["amazon-photos", "lighterpack"],
+  "confirmedByTodd": true,
+  "photos": [
+    { "file": "roan-01", "caption": "Layers of ridges from the highlands" },
+    { "file": "roan-02", "caption": "Autumn grass on the balds" },
+    { "file": "roan-03", "caption": "Rounded bald" },
+    { "file": "roan-04", "caption": "Doll Flats" },
+    { "file": "roan-05", "caption": "Tent under the moon" },
+    { "file": "roan-06", "caption": "Leaving North Carolina" },
+    { "file": "roan-07", "caption": "Fall color out to the mountains" },
+    { "file": "roan-08", "caption": "Hardcore Cascades" }
+  ],
+  "writeup": "",
+  "howTheVanDid": ""
+}

@@ -1,0 +1,27 @@
+{
+  "slug": "mi26",
+  "name": "Lower Michigan: Dunes & Singletrack",
+  "when": "May 2026",
+  "note": "A spring weekend of dunes, beach and mountain bike trails.",
+  "isTrip": true,
+  "vanTrip": true,
+  "tag": null,
+  "cover": "mi26-03",
+  "states": ["MI"],
+  "nightsOut": null,
+  "where": [
+    { "trailSystem": "Sleeping Bear Dunes area", "town": "Cleveland Township", "state": "MI", "area": [-86.0, 44.9] },
+    { "trailSystem": "Glacial Hills", "town": "Bellaire", "state": "MI", "area": [-85.2, 45.0] },
+    { "trailSystem": "DTE Energy Foundation Trail", "town": "Lyndon Township", "state": "MI", "area": [-84.1, 42.4] }
+  ],
+  "stats": { "ridden": 40, "hiked": 0, "paddled": 0, "unit": "mi", "ascentFt": 3673 },
+  "sources": ["garmin", "ridewithgps", "amazon-photos"],
+  "confirmedByTodd": true,
+  "photos": [
+    { "file": "mi26-01", "caption": "Bike on the path through the dunes" },
+    { "file": "mi26-02", "caption": "Evening on the beach" },
+    { "file": "mi26-03", "caption": "Parked along the lakefront under grey skies" }
+  ],
+  "writeup": "",
+  "howTheVanDid": ""
+}

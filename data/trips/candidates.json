@@ -1,0 +1,36 @@
+{
+  "_note": "Candidates only, not loaded by the site. include and vanTrip record Todd's choices on 2026-12-02. Stats and places are not yet confirmed. Read from Garmin Connect, Ride with GPS, Amazon Photos album names and Gaia folder names on 2026-12-02. plannedOnly entries are Gaia folders with no matching activity found and must not go on the site. Places are inferred from auto-generated county and town names, so labels and states are unconfirmed. Only entries with an album have a photo match. vanTrip is true only where the album title says vanpacking. Miles are rounded. Never add coordinates, tracks, campsites or anything about the home area.",
+  "confirmedByTodd": false,
+  "candidates": [
+    { "start": "2023-06-30", "end": "2023-07-04", "label": "Appalachian Trail section, Carver's Gap to Damascus", "onSite": null, "places": ["Mitchell County", "Avery County", "Carter County"], "hikes": 4, "hikedMi": 63, "vanTrip": false, "sources": ["garmin", "amazon-photos"], "states": ["NC", "TN", "VA"], "album": "Carver's Gap to Damascus - AT", "note": "VA comes from the album title. Garmin names only NC and TN counties.", "include": true },
+    { "start": "2023-09-02", "end": "2023-09-07", "label": "NW Michigan bikepacking, North Country Trail loop", "onSite": null, "places": [], "rides": 6, "riddenMi": 211, "ascentFt": 15682, "vanTrip": false, "sources": ["garmin", "amazon-photos", "gaia"], "states": ["MI"], "album": "Stinky Pinky Ride. 2023", "note": "Photos show a National Forest river access sign at Bear Creek. The route name is from a Gaia planning folder.", "include": true },
+    { "start": "2024-06-15", "end": "2024-06-21", "label": "Appalachian Trail section, GA to NC", "onSite": "at", "places": ["Gilmer County", "Union County", "Towns County", "Macon County"], "hikes": 7, "hikedMi": 120, "vanTrip": false, "sources": ["garmin", "ridewithgps", "amazon-photos"], "states": ["GA", "NC"], "album": "Springer to Winding Stair Gap - June 2024", "include": true },
+    { "start": "2024-10-20", "end": "2024-10-24", "label": "Michigan", "onSite": "michigan", "places": ["Antrim County", "Keweenaw County", "Grand Traverse County"], "rides": 3, "riddenMi": 43, "ascentFt": 3773, "vanTrip": true, "sources": ["garmin", "ridewithgps", "amazon-photos"], "states": ["MI"], "towns": ["Forest Home", "Copper Harbor", "East Bay"], "album": "Vanpacking Michigan - Oct 24", "include": true },
+    { "start": "2025-04-12", "end": "2025-04-18", "label": "New River Gorge and Pisgah", "onSite": "pisgah", "places": ["Fayette County", "Greene County", "Henderson County", "Caldwell County"], "rides": 4, "riddenMi": 39, "ascentFt": 5374, "vanTrip": true, "sources": ["garmin", "ridewithgps", "amazon-photos"], "states": ["WV", "TN", "NC"], "album": "Vanpacking - Pisgah April 2025", "include": true },
+    { "start": "2025-05-21", "end": "2025-05-22", "label": "Pisgah", "onSite": "pisgah", "places": ["Henderson County"], "rides": 3, "riddenMi": 25, "ascentFt": 3451, "vanTrip": true, "sources": ["garmin", "ridewithgps"], "states": ["NC"], "include": true, "note": "Folds into the existing Pisgah page. No Tsali activity found." },
+    { "start": "2025-07-03", "end": "2025-07-06", "label": "Adirondacks", "onSite": "adk", "places": ["Santa Clara", "Piercefield"], "rides": 3, "riddenMi": 16, "paddles": 7, "paddledMi": 16, "vanTrip": true, "sources": ["garmin", "ridewithgps"], "states": ["NY"], "note": "Ride with GPS shows 4 paddles to Garmin's 7, same 16 miles.", "include": true },
+    { "start": "2025-09-15", "end": "2025-09-18", "label": "Pisgah and Max Patch", "onSite": "pisgah", "places": ["Transylvania County", "Henderson County", "Madison County"], "rides": 2, "riddenMi": 15, "ascentFt": 1953, "hikes": 1, "hikedMi": 4, "vanTrip": true, "sources": ["garmin", "ridewithgps"], "states": ["NC", "TN"], "note": "Garmin places the hike in Madison County, Ride with GPS in Cocke County, TN.", "include": true },
+    { "start": "2025-10-13", "end": "2025-10-14", "label": "Pisgah", "onSite": "pisgah", "places": ["Henderson County"], "rides": 2, "riddenMi": 14, "ascentFt": 2344, "vanTrip": true, "sources": ["garmin", "ridewithgps"], "states": ["NC"], "include": true },
+    { "start": "2026-05-24", "end": "2026-05-26", "label": "Michigan", "onSite": null, "places": ["Leelanau County", "Antrim County", "Washtenaw County"], "rides": 3, "riddenMi": 40, "ascentFt": 3673, "vanTrip": true, "sources": ["garmin", "ridewithgps"], "states": ["MI"], "towns": ["Cleveland Township", "Forest Home", "Lyndon"], "include": true },
+    { "start": "2026-09-04", "end": "2026-09-09", "label": "TN and NC", "onSite": null, "places": ["Carter County", "Henderson County"], "hikes": 1, "hikedMi": 3, "rides": 3, "riddenMi": 40, "ascentFt": 6986, "vanTrip": true, "sources": ["garmin", "ridewithgps"], "states": ["TN", "NC"], "note": "The 7.6 mile ride on 9/4 shows under Garmin's hiking filter. Its 1,859 ft of ascent is from Ride with GPS, the other 5,127 ft from Garmin.", "include": true }
+  ],
+  "olderAlbums": [
+    { "album": "roan Highlands", "albumDate": "2020-10-06", "include": true, "vanTrip": false, "label": "Roan Highlands", "states": ["NC", "TN"], "note": "Pre-van, shown smaller. Photo album only, no activity read. States come from the place name." },
+    { "album": "Oil Creek, 2020", "albumDate": "2020-03-01", "include": false },
+    { "album": "oil creek 2022", "albumDate": "2022-01-30", "include": false },
+    { "album": "Grayson Highlands 2-5-22", "albumDate": "2022-03-07", "include": true, "vanTrip": false, "label": "Grayson Highlands", "states": ["VA"], "note": "Pre-van, shown smaller. Photo album only, no activity read. States come from the place name." },
+    { "album": "Bikepacking - May 28-29, 2022", "albumDate": "2022-05-31", "include": false },
+    { "album": "Oil creek 2023", "albumDate": "2023-01-29", "include": false }
+  ],
+  "plannedOnly": ["Tsali", "Kentucky Adventure Trail", "Big South Fork", "Great Allegheny Passage"],
+  "gearLists": [
+    { "url": "https://lighterpack.com/r/daswmg", "title": "Grayson Highlands (4 days), May 2019", "totalLb": 19.2, "baseLb": 7.82, "match": null },
+    { "url": "https://lighterpack.com/r/4ep1tq", "title": "Northern Blue Ridge Parkway (3 days), July 2019", "totalLb": 19.45, "baseLb": 7.64, "match": null },
+    { "url": "https://lighterpack.com/r/mmtezx", "title": "SNP (6.5 days), Aug to Sep 2019", "totalLb": 18.38, "baseLb": 8.57, "match": null },
+    { "url": "https://lighterpack.com/r/a0if1d", "title": "Roan Mtn, Oct 2020", "totalLb": 20.8, "baseLb": 9.09, "match": "roan Highlands" },
+    { "url": "https://lighterpack.com/r/uzkpo5", "title": "Great Smoky Mountains, June 18, 5 day", "totalLb": 20.3, "baseLb": 7.73, "match": "Possibly June 2022, matching a Garmin hike in Swain County" },
+    { "url": "https://lighterpack.com/r/de9tzn", "title": "Roan to Damascus, June 30 to July 4, 2023", "totalLb": 21.67, "baseLb": 9.97, "match": "2023-06-30" },
+    { "url": "https://lighterpack.com/r/3o2p8b", "title": "AT 0 to 100ish, June 15 to 23", "totalLb": 22.39, "baseLb": 9.82, "match": "2024-06-15" },
+    { "url": "https://lighterpack.com/r/f4gdjo", "title": "MI bikepacking, Sleeping Bear", "totalLb": 6.51, "baseLb": 6.27, "match": "2023-09-02" }
+  ]
+}

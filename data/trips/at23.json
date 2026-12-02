@@ -1,0 +1,39 @@
+{
+  "slug": "at23",
+  "name": "Carver's Gap to Damascus, AT section hike",
+  "when": "June & July 2023",
+  "note": "Five days north on the Appalachian Trail over the Roan balds and into Virginia.",
+  "isTrip": true,
+  "vanTrip": false,
+  "tag": "On foot",
+  "cover": "at23-04",
+  "states": ["TN", "NC", "VA"],
+  "nightsOut": null,
+  "where": [
+    { "trailSystem": "Appalachian Trail", "town": "Carver's Gap", "state": "TN", "area": [-82.1, 36.1] },
+    { "trailSystem": "Appalachian Trail", "town": "Damascus", "state": "VA", "area": [-81.8, 36.6] }
+  ],
+  "stats": { "ridden": 0, "hiked": 63, "paddled": 0, "unit": "mi", "ascentFt": 0, "packBaseLb": 9.97, "packListUrl": "https://lighterpack.com/r/de9tzn" },
+  "sources": ["garmin", "amazon-photos", "lighterpack"],
+  "confirmedByTodd": true,
+  "photos": [
+    { "file": "at23-01", "caption": "Red barn shelter in the fog" },
+    { "file": "at23-02", "caption": "Along the side of the barn" },
+    { "file": "at23-03", "caption": "Trail over a grassy bald" },
+    { "file": "at23-04", "caption": "Ridge view from a rock outcrop" },
+    { "file": "at23-05", "caption": "Feet up in the shelter" },
+    { "file": "at23-06", "caption": "Shelter in the woods" },
+    { "file": "at23-07", "caption": "Rocky trail along the creek" },
+    { "file": "at23-08", "caption": "Reservoir under low clouds" },
+    { "file": "at23-09", "caption": "Clouds lifting off the ridge" },
+    { "file": "at23-10", "caption": "Trail mark cut into a log" },
+    { "file": "at23-11", "caption": "Tent pitched in the trees" },
+    { "file": "at23-12", "caption": "Resting in the tent" },
+    { "file": "at23-13", "caption": "Green tunnel" },
+    { "file": "at23-14", "caption": "Log shelter" },
+    { "file": "at23-15", "caption": "Trail signs at a junction" },
+    { "file": "at23-16", "caption": "Walking into Damascus" }
+  ],
+  "writeup": "",
+  "howTheVanDid": ""
+}

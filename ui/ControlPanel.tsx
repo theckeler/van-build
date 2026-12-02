@@ -1,3 +1,6 @@
+import { ExternalIcon } from "./ExternalIcon";
+import { GitHubIcon } from "./GitHubIcon";
+
 // Copy comes from the static page's #panel section.
 const PANEL = {
   heading: "Control panel",
@@ -51,6 +54,7 @@ export function ControlPanel() {
               className={`${BUTTON} bg-accent text-accent-ink hover:brightness-110`}
             >
               {PANEL.demo.label}
+              <ExternalIcon />
             </a>
             <a
               href={PANEL.code.href}
@@ -58,7 +62,9 @@ export function ControlPanel() {
               rel="noopener"
               className={`${BUTTON} bg-transparent text-accent hover:bg-soft`}
             >
+              <span className="mr-2 inline-flex"><GitHubIcon /></span>
               {PANEL.code.label}
+              <ExternalIcon />
             </a>
           </div>
           <p className="mt-3 text-[13px] text-muted">{PANEL.note}</p>
