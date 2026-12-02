@@ -9,8 +9,11 @@ index.html        build sheet + gallery markup
 css/style.css     styles (light and dark)
 js/photos.js      gallery data: trips, dates, captions
 js/app.js         masonry grid, trip filters, lightbox (arrow keys, swipe, Esc)
+js/ratios.js      aspect ratios per photo, so tiles reserve space before images load
 images/full/      1600px photos for the lightbox
-images/thumb/     cropped grid thumbnails
+images/thumb/     grid thumbnails, max 900x700, uncropped
+images/panel/     control panel demo screenshots (desktop and phone crops)
+data/trips/       trip data (planned; see docs/plan.md)
 ```
 
 ## Run locally
@@ -23,8 +26,9 @@ Then open http://localhost:8000.
 
 ## Add a trip
 
-1. Drop photos into `images/full/` and a cropped copy into `images/thumb/` using the same file name.
-2. Add a trip object to `js/photos.js` with `id`, `name`, `when`, `note` and `photos: [["file-name", "Caption"], ...]`.
+1. Drop photos into `images/full/` and a thumbnail (max 900x700, uncropped) into `images/thumb/` using the same file name.
+2. Add the photo's aspect ratio to `js/ratios.js`.
+3. Add a trip object to `js/photos.js` with `id`, `name`, `when`, `note` and `photos: [["file-name", "Caption"], ...]`.
 
 Newest trips go first.
 
@@ -35,7 +39,7 @@ Every photo has its EXIF data stripped (no GPS or dates) and license plates blur
 ## Deploy
 
 GitHub Pages: Settings → Pages → Deploy from branch → `main` / root.
-Vercel: import the repo with no framework preset, then deploy.
+Vercel: while the site is static, import with no framework preset. After the Next.js rebuild, use the Next.js preset (static export).
 
 ## Docs
 

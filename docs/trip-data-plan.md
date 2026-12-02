@@ -9,17 +9,11 @@ The site grows into an adventure site that stays van-focused.
 - Pre-van or on-foot trips (AT section, 2023 bikepacking) are tagged and shown smaller, after the van trips.
 - Stats row split into van numbers (trips, states, nights) and adventure numbers (miles ridden, paddled, hiked).
 
-## Sources
-Read through Claude in Chrome (already signed in). Passwords, 2FA and CAPTCHAs are handled by Todd. Ask before downloads, form submits or settings changes.
-- Recorded, proof of what happened: Garmin Connect (browse directly), Ride with GPS, onX tracks.
-- Planning context: Gaia GPS, other route tools, Apple Notes itineraries (treat as plans, not proof).
-- Gear: LighterPack.
-- Photos: Amazon Photos.
-
-Only stops confirmed by a recorded activity or photos go on the site.
+## Sources and workflow
+See Phase 2 in `docs/plan.md` (Chrome workflow, sites, imported-route rule, scope). Only stops confirmed by a recorded activity or photos go on the site.
 
 ## Privacy
-Trail systems and towns only. No campsites, dispersed spots, GPS tracks, exact points or home area.
+Trail systems and towns only. No campsites, dispersed spots, GPS tracks, exact points or home area. See `CLAUDE.md` for the full rules.
 
 ## Trips to verify
 - Michigan UP, Oct 2024. Planned: Glacial Hills (Bellaire), Copper Harbor, Valley Spur (Munising), Marquette.
@@ -27,9 +21,8 @@ Trail systems and towns only. No campsites, dispersed spots, GPS tracks, exact p
 - Pisgah and Max Patch, Sep and Oct 2025.
 - Adirondacks, Summer 2025.
 - AT section, GA to NC, June 2024.
-- Unconfirmed: Tsali and Pisgah May 2025, Land Between the Lakes, Michigan + Wisconsin ferry trip, NW Michigan bikepacking 2023.
+- More trips will be found from the data (activities crossed with Amazon Photos album dates), not from a guessed list. Skip family albums.
 
 ## Open questions
 - Site name and domain.
 - Trip write-ups: Todd drafts, or Claude drafts from data for Todd to edit.
-- LighterPack profile URL.

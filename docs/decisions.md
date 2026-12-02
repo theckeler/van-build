@@ -8,3 +8,6 @@ Short log of choices made for this site, newest last.
 - **Next.js App Router + Tailwind, static export, on Vercel.** Todd's preferred stack, already on Vercel, preview deploys per branch. The repo on GitHub is the portfolio piece; Vercel hosts the site.
 - **Control panel shares the palette.** Its dark theme uses this site's warm charcoal and orange; its light theme keeps lime green.
 - **Real data over plans.** Trip stops and stats come from recorded activities (Garmin Connect, Ride with GPS, onX), browsed directly. Apple Notes itineraries are context only.
+- **Prices and client names are fine. Agreed (Todd), 2026-12-02.** Ballpark prices in the garage build doc stay public (they are estimates). Client names in git history are not a concern, so no history rewrite. The working tree stays free of client names anyway.
+- **Trip origins show the destination only. Agreed (Todd), 2026-12-02.** Trail systems and towns visited, no start point or route from home.
+- **Trip data scope. Agreed (Todd), 2026-12-02.** All big adventures, not only van trips. Trips are found by crossing Garmin and Ride with GPS activity dates with Amazon Photos album dates, skipping family albums. Routes and other users' content are never proof. Data goes in `data/trips/` on `main`.

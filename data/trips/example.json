@@ -1,0 +1,19 @@
+{
+  "_note": "Schema example only. Never add coordinates, GPS tracks, campsite names or anything about the home area. Proof comes from recorded activities and photos, never from routes or other users' content.",
+  "slug": "example-trip",
+  "name": "Example Trip",
+  "when": "October 2024",
+  "vanTrip": true,
+  "tag": null,
+  "states": ["XX"],
+  "nightsOut": 0,
+  "where": [
+    { "trailSystem": "Example Trail System", "town": "Example Town", "state": "XX" }
+  ],
+  "stats": { "ridden": 0, "hiked": 0, "paddled": 0, "unit": "mi", "ascentFt": 0 },
+  "sources": ["garmin"],
+  "confirmedByTodd": false,
+  "photos": [],
+  "writeup": "",
+  "howTheVanDid": ""
+}

@@ -16,8 +16,15 @@ How it works:
 2. If a site shows a sign-in page, stop and ask Todd to sign in. Never type passwords, 2FA codes or solve CAPTCHAs.
 3. Read only. Ask before any download, export request, form submit or settings change.
 4. Go trip by trip: open the activities for the trip's date range, note sport, date, distance, elevation, trail system and nearest town.
-5. Write findings to `data/trips/<slug>.json` (or MDX). Never store GPS tracks, coordinates, campsite names or anything about the home area.
-6. Show Todd a per-trip summary to confirm before it goes on the site.
+5. Routes are plans, and some are imported from other users (a "by <other user>" line). Only recorded activities and photos count as proof. Never use another user's route, name or email.
+6. Write findings to `data/trips/<slug>.json` (or MDX). Never store GPS tracks, coordinates, campsite names or anything about the home area.
+7. Show Todd a per-trip summary to confirm before it goes on the site.
+
+Scope (decided):
+- Drop the unconfirmed list (Tsali, Land Between the Lakes, ferry trip, NW Michigan 2023). Instead, find trips from the data: Garmin and Ride with GPS activities plus Amazon Photos albums, crossing photo dates with activity dates.
+- Cover all big adventures, not only van trips. Van trips lead; others are tagged and smaller.
+- Skip any Amazon Photos album that has family in it. Todd left an album open in the Amazon tab.
+- Output goes to `data/trips/` on `main`.
 
 Sites, in order:
 - [ ] Garmin Connect: rides, paddles, hikes, bikepacking. Main source of proof.
