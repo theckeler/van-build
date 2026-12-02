@@ -41,3 +41,4 @@ Short log of choices made for this site, newest last.
 - **Gaia area links on the Where lines. Agreed (Todd), 2026-12-02.** Each place links to Gaia centred on the public area at county zoom. No coordinates are printed. Todd chose this over printing trailhead coordinates. The centres are Claude's rough values to one decimal, carried in the link.
 - **Claude merges this pull request. Agreed (Todd), 2026-12-02.** Todd asked for the trip work to be opened as one pull request into `next` and merged. This is a single exception to the rule that Todd merges and to one piece per pull request.
 - **Schematic trip maps are on the to-do. Agreed (Todd), 2026-12-02.** Drawn, not tiled, in a later session.
+- **Release pull request into `main`. Agreed (Todd), 2026-12-02.** Todd asked for `next` to be opened as a pull request into `main` before closing the session. Todd merges it.
