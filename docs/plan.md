@@ -22,9 +22,11 @@ Scaffold notes from the 2026-12-02 review (Proposed, Claude):
 - [x] Port components: top bar, hero with fade, build cards, control panel section, What's next, gallery (masonry + lightbox + sticky trip titles), theme toggle.
 - [x] Move trip data from `js/photos.js` + `js/ratios.js` into typed data files.
 - [ ] Match the current static site exactly (screenshot both, light and dark, desktop and 390px).
-- [ ] Deploy preview on Vercel, then merge to `main`.
+- [x] Deploy preview on Vercel, then merge to `main`. Released 2026-12-02 (PR #15).
 
 ### Pre-launch fixes (from the 2026-12-02 check of `next`)
+Set aside on 2026-12-02 (Agreed (Todd)). Kept for reference.
+
 - [x] Blur readable license plates in `pg-09`, `pg-11` and `mi-11` (PRs #12 and #13, merged).
 - [ ] Home page mobile LCP from 4.73s to under 2.5s. Responsive hero variants with a portrait phone crop in AVIF or WebP, near 60 to 80KB, with `srcset` or `<picture>` and a high priority preload. An 800px, 117KB test copy still measured 2.95s, so measure again after.
 - [ ] Contrast: "View the code" is 4.39 in light theme. Top bar links over the hero dip to 4.0, so raise the chip fill from `bg-scrim/35` to about `/50`.
@@ -129,7 +131,7 @@ Trips to confirm: see `docs/trip-data-plan.md`.
 - [ ] Trip pages `/trips/[slug]`: photos, where, stats, write-up, "How the van did". Ten pages have photos, where and stats (2026-12-02). Write-ups and "How the van did" are empty.
 - [x] Home Adventures cards; pre-van trips tagged and smaller.
 - [ ] Stats row: van (trips, states, nights) and adventure (miles ridden, paddled, hiked).
-- [ ] Schematic map on each trip page: a drawn SVG from `where[].area`, places in the order visited, with labels. Same idea as a hand drawn loop map. No tracks, camps or map tiles. Todd added it on 2026-12-02.
+- [ ] Trip page map, on hold. A first schematic (dots and dotted lines) was rejected on 2026-12-02. Ask Todd what it should look like. Still no tracks, camps or map tiles.
 - [ ] State-level map (state dots only).
 - [ ] Trailhead FAQ.
 
