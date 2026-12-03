@@ -1,12 +1,12 @@
 "use client";
 
 import { useState } from "react";
-import type { GalleryTrip } from "@/data/types";
+import type { PhotoSet } from "@/data/types";
 import { Lightbox, toSlides } from "./Lightbox";
 import { Masonry } from "./Masonry";
 
 /** One trip's masonry and photo viewer, for its own page. */
-export function TripPhotos({ trip }: { trip: GalleryTrip }) {
+export function TripPhotos({ trip }: { trip: PhotoSet }) {
   const [openedAt, setOpenedAt] = useState<number | null>(null);
 
   return (

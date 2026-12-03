@@ -13,7 +13,7 @@ const COLUMN_QUERIES = [
 
 /**
  * Until the width is known, wide screens keep the 2 column layout unseen, so the repack is not a visible shift
- * (opening /#gallery scored 0.39 without this). The timed reveal covers a script bundle that never arrives.
+ * (a page opened straight onto the grid scored 0.39 without this). The timed reveal covers a script bundle that never arrives.
  * Phones and pages without scripting show the columns at once.
  */
 const HIDE_UNTIL_MEASURED = `
@@ -56,12 +56,10 @@ function pack(photos: Photo[], count: number) {
 
 type Props = {
   photos: Photo[];
-  /** Index of the first photo in the flat list of every gallery photo. */
-  startIndex?: number;
   onOpen?: (index: number) => void;
 };
 
-export function Masonry({ photos, startIndex = 0, onOpen }: Props) {
+export function Masonry({ photos, onOpen }: Props) {
   const { count, measured } = useColumnCount();
 
   return (
@@ -76,7 +74,7 @@ export function Masonry({ photos, startIndex = 0, onOpen }: Props) {
       {pack(photos, count).map((items, column) => (
         <div key={column} className="flex flex-1 flex-col gap-1.5 sm:gap-2.5">
           {items.map(({ photo, at }) => (
-            <PhotoTile key={photo.file} photo={photo} index={startIndex + at} onOpen={onOpen} />
+            <PhotoTile key={photo.file} photo={photo} index={at} onOpen={onOpen} />
           ))}
         </div>
       ))}

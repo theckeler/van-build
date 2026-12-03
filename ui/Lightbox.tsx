@@ -1,10 +1,10 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import type { GalleryTrip } from "@/data/types";
+import type { PhotoSet } from "@/data/types";
 
 type Slide = {
-  /** Position in the flat list of every gallery photo, the same number the tile carries in data-index. */
+  /** Position in the photo set, the same number the tile carries in data-index. */
   index: number;
   file: string;
   alt: string;
@@ -17,10 +17,10 @@ const SWIPE = 50;
 const BUTTON = "size-14 cursor-pointer rounded-lg text-photo leading-none";
 const ARROW = `${BUTTON} text-[44px] max-sm:absolute max-sm:bottom-2`;
 
-export function toSlides(trip: GalleryTrip, startIndex = 0): Slide[] {
+export function toSlides(trip: PhotoSet): Slide[] {
   const name = trip.name.split(":")[0];
-  return trip.photos.map((photo, at) => ({
-    index: startIndex + at,
+  return trip.photos.map((photo, index) => ({
+    index,
     file: photo.file,
     alt: photo.caption,
     caption: `${photo.caption} · ${name}, ${trip.when}`,

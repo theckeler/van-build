@@ -40,7 +40,8 @@ Same rules as Todd's van control panel, so the two stay consistent.
 - Images: keep the existing pipeline (pre-sized JPEGs, EXIF stripped). `next/image` with `unoptimized: true` for static export, or a build-time step.
 
 ## Information architecture
-- `/` home: hero, What's installed (build cards), Control panel, What's next, Adventures (trip cards).
+- `/` home: hero, What's installed (build cards, then a build photo teaser), Control panel, What's next, Adventures (trip cards).
+- `/build-log` build progress photos (masonry + lightbox). There is no home gallery.
 - `/trips/[slug]` trip pages: photos (masonry + lightbox), where (trail systems and towns), stats, short write-up, "How the van did" section.
 - Van trips lead. Pre-van or on-foot trips (AT section 2024, NW Michigan bikepacking 2023) are tagged and shown smaller, after the van trips.
 - Stats row split into van numbers (trips, states, nights out) and adventure numbers (miles ridden, paddled, hiked).

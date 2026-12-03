@@ -6,7 +6,7 @@ import { TripDetails } from "@/ui/TripDetails";
 import { TripHeader } from "@/ui/TripHeader";
 import { TripPhotos } from "@/ui/TripPhotos";
 
-/** Gallery groups that are not trips, such as build progress, get no page. */
+/** Anything marked as not a trip gets no page here. */
 const pages = trips.filter((trip) => trip.isTrip);
 
 type Props = { params: Promise<{ slug: string }> };

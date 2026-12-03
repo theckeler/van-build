@@ -2,15 +2,17 @@
 
 **Last updated:** 2026-12-02
 
-**Where it stands:** `next` holds the Next.js port plus the 12/2 trip work: Adventures cards on the home page, ten trip pages with places and stats, 57 new photos, pack lists, Gaia area links, a phone nav drawer, a van home icon and a one button theme toggle. `main` still serves the static site in production. The home page LCP was over budget before this work and has not been measured since.
+**Where it stands:** `next` holds the Next.js port plus the 12/2 trip work: Adventures cards on the home page, ten trip pages with places and stats, 57 new photos, pack lists, Gaia area links, a phone nav drawer, a van home icon and a one button theme toggle. The home gallery is gone: the build photos are on `/build-log` with a four photo teaser under What's installed. `main` still serves the static site in production. The home page LCP was over budget before this work and has not been measured since.
+
+**Not checked on the build log change:** light theme, a full 1280px pass, viewer focus return, LCP and CLS.
 
 **Plate fix (12/2):** three photos (`pg-09`, `pg-11`, `mi-11`) had readable license plates, including on the live site. Todd merged the blur into `main` (PR #12) and `next` (PR #13, `8c75571`). The production deploy of `main` reached READY. The live URL was not opened to view the photos. The old files remain in git history and the earlier Claude artifact copy of the site has not been checked.
 
 **Open from the pre-launch check** (full report in `.claude/prelaunch-report.md`, untracked, this machine only; list in `docs/plan.md` Phase 1):
 - Home page mobile LCP is 4.73s against a 2.5s budget. CLS passes.
-- Gallery and trip photos take about 9s on a throttled phone connection.
+- Gallery and trip photos took about 9s on a throttled phone connection (measured before the home gallery was removed).
 - "View the code" (light theme) and some top bar links over the hero are below 4.5:1 contrast.
-- Smaller items: tab order, sticky titles over focused tiles, 21px inline links, 404 page, skip link.
+- Smaller items: photo grid tab order, 21px inline links, 404 page, skip link.
 
 Todd put the LCP and contrast fixes off on 12/2.
 
@@ -18,10 +20,9 @@ Todd put the LCP and contrast fixes off on 12/2.
 
 **Next (order Proposed (Claude), 2026-12-02), best started in a fresh session:**
 1. Schematic trip maps (on the to-do, Agreed (Todd)): an SVG per trip drawn from `where[].area`, places in the order visited, no tracks, camps or tiles.
-2. Home gallery: the cards now cover the trips, so decide whether the gallery shrinks to build progress. It holds 148 photos.
-3. LCP and contrast fixes, then measure again.
-4. Merge `next` into `main` when Todd says, after "Before production".
-5. Captions, trip notes and write-ups are drafts for Todd. Recheck the 91 older photos for people at about 600px.
+2. LCP and contrast fixes, then measure again.
+3. Merge `next` into `main` when Todd says, after "Before production".
+4. Captions, trip notes and write-ups are drafts for Todd. Recheck the 91 older photos for people at about 600px.
 
 Todd's free usage reset (expires Dec 10, 5:00 PM EST) is unused. No parallel sessions.
 

@@ -13,7 +13,7 @@ export const metadata: Metadata = {
     "A DIY overland build on a 2023 Mercedes Sprinter 2500 AWD: what's installed, what's next, and where it's been.",
   openGraph: {
     title: "Sprinter Build Sheet",
-    description: '2023 Sprinter 2500 AWD, 144" high roof. DIY overland build and trip gallery.',
+    description: '2023 Sprinter 2500 AWD, 144" high roof. DIY overland build and adventures.',
     images: ["/images/full/pg-05.jpg"],
   },
 };
