@@ -15,7 +15,8 @@ function renderPart(part: Part, index: number) {
   );
 }
 
-export function BuildCards() {
+/** children sits below the cards, inside the same section. */
+export function BuildCards({ children }: { children?: React.ReactNode }) {
   return (
     <section data-vb="build-cards" id="build" className="vb-build-cards px-(--pad) py-[clamp(40px,6vw,80px)]">
       <h2 className="mb-6">{BUILD_HEADING}</h2>
@@ -45,6 +46,7 @@ export function BuildCards() {
           </article>
         ))}
       </div>
+      {children}
     </section>
   );
 }

@@ -11,7 +11,6 @@ const LINKS = [
   { id: "panel", label: "Panel" },
   { id: "next", label: "What's next" },
   { id: "adventures", label: "Adventures" },
-  { id: "gallery", label: "Gallery" },
 ];
 
 /** A section counts as active once its top passes this line, just under the bar. */
@@ -36,11 +35,8 @@ function useBarState(ref: React.RefObject<HTMLElement | null>, startSolid: boole
       setActive(passed.at(-1)?.id ?? null);
     };
 
-    // Trip titles stick just under the bar, so they need its height.
-    const measure = new ResizeObserver(() => {
-      document.documentElement.style.setProperty("--bar-h", `${bar.offsetHeight}px`);
-      update();
-    });
+    // Also runs once on observe, which sets the first state.
+    const measure = new ResizeObserver(update);
 
     measure.observe(bar);
     window.addEventListener("scroll", update, { passive: true });

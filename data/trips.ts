@@ -1,4 +1,4 @@
-import type { GalleryTrip, Trip, TripData } from "./types";
+import type { Trip, TripData } from "./types";
 import measured from "./generated/ratios.json";
 import adk from "./trips/adk.json";
 import at from "./trips/at.json";
@@ -25,15 +25,10 @@ function withRatios(trip: TripData): Trip {
   };
 }
 
-/** Gallery order: build progress, van trips newest first, then on-foot, bikepacking and pre-van trips. */
-const order: TripData[] = [build, tn26, mi26, pisgah, adk, michigan, at, at23, nwmi23, gray, roan];
+/** Card order: van trips newest first, then on-foot, bikepacking and pre-van trips. */
+const order: TripData[] = [tn26, mi26, pisgah, adk, michigan, at, at23, nwmi23, gray, roan];
 
 export const trips: Trip[] = order.map(withRatios);
 
-export const galleryTrips: GalleryTrip[] = trips.map(({ slug, name, when, note, photos }) => ({
-  slug,
-  name,
-  when,
-  note,
-  photos,
-}));
+/** Shaped like a trip, but it has its own page and no card. */
+export const buildLog: Trip = withRatios(build);

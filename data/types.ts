@@ -3,9 +3,9 @@ export type TripData = {
   slug: string;
   name: string;
   when: string;
-  /** Shown under the trip title in the gallery. */
+  /** Shown under the trip title. */
   note: string;
-  /** False for gallery groups that are not trips, such as build progress. They get no trip page. */
+  /** False for photo sets that are not trips, such as build progress. They get no trip page or card. */
   isTrip: boolean;
   vanTrip: boolean | null;
   tag: string | null;
@@ -31,5 +31,5 @@ export type Photo = PhotoData & { ratio: number };
 
 export type Trip = Omit<TripData, "photos"> & { photos: Photo[] };
 
-/** What the gallery needs from a trip. Other fields stay out of the page payload. */
-export type GalleryTrip = Pick<Trip, "slug" | "name" | "when" | "note" | "photos">;
+/** What the photo grid and viewer need from a trip. Other fields stay out of the page payload. */
+export type PhotoSet = Pick<Trip, "slug" | "name" | "when" | "note" | "photos">;

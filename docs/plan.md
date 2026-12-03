@@ -29,10 +29,10 @@ Scaffold notes from the 2026-12-02 review (Proposed, Claude):
 - [ ] Home page mobile LCP from 4.73s to under 2.5s. Responsive hero variants with a portrait phone crop in AVIF or WebP, near 60 to 80KB, with `srcset` or `<picture>` and a high priority preload. An 800px, 117KB test copy still measured 2.95s, so measure again after.
 - [ ] Contrast: "View the code" is 4.39 in light theme. Top bar links over the hero dip to 4.0, so raise the chip fill from `bg-scrim/35` to about `/50`.
 - [ ] Smaller thumbnails (about 400px) with `srcset` and `sizes`. Photos take about 9s to finish on a throttled phone connection.
-- [ ] Gallery tab order runs down columns. Fix with grid row spans or record it as accepted.
-- [ ] `scroll-margin-top` on photo tiles so sticky titles do not cover a focused tile.
+- [ ] Photo grid tab order runs down columns (trip pages and `/build-log`). Fix with grid row spans or record it as accepted.
+- [x] Sticky titles covering a focused tile: gone with the home gallery.
 - [ ] 12 inline product links are 21px tall. Pad them or record the exception.
-- [ ] Add `app/not-found.tsx`, a skip link and optionally a live status for the gallery filter.
+- [ ] Add `app/not-found.tsx` and a skip link.
 
 ### Component checklist (one PR each into `next`)
 Written 2026-12-02 for the port stage. Work top to bottom. Follow the entry literally; if something is not covered, copy what the static site does and note it in the PR.
@@ -128,6 +128,7 @@ Trips to confirm: see `docs/trip-data-plan.md`.
 ## Phase 3: Adventure features
 - [ ] Trip pages `/trips/[slug]`: photos, where, stats, write-up, "How the van did". Ten pages have photos, where and stats (2026-12-02). Write-ups and "How the van did" are empty.
 - [x] Home Adventures cards; pre-van trips tagged and smaller.
+- [x] Home gallery replaced by a `/build-log` page and a teaser under What's installed (2026-12-02). The gallery, filter and trip section entries in the Phase 1 checklist are history.
 - [ ] Stats row: van (trips, states, nights) and adventure (miles ridden, paddled, hiked).
 - [ ] Schematic map on each trip page: a drawn SVG from `where[].area`, places in the order visited, with labels. Same idea as a hand drawn loop map. No tracks, camps or map tiles. Todd added it on 2026-12-02.
 - [ ] State-level map (state dots only).

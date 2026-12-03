@@ -5,7 +5,7 @@ import type { Photo } from "@/data/types";
 
 type Props = {
   photo: Photo;
-  /** Position in the flat list of every gallery photo, across trips. */
+  /** Position in the photo set. */
   index: number;
   onOpen?: (index: number) => void;
 };
