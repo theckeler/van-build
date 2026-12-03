@@ -31,7 +31,7 @@ Same rules as Todd's van control panel, so the two stay consistent.
 - **Every input, select and textarea is 16px** at every width, or iPhones zoom on tap.
 - **Let the layout flow.** No negative margins. No explicit heights or widths unless really needed (images, icons, full-height drawers).
 - **Accessibility.** Icon-only buttons have an `aria-label` and a visible focus ring. Color is never the only signal.
-- **Performance budget, measured with real throttling:** mobile LCP under 2.5s, CLS under 0.05, small JS on content pages. Set it before the photos are ported, not after.
+- **Performance budget, measured with real throttling:** mobile LCP under 2.5s, CLS under 0.05, small JS on content pages. Set it before the photos are ported, not after. Set aside since 2026-12-02 (Agreed (Todd)): do not raise it unless Todd asks.
 - Pick the Tailwind major version deliberately and record it in `docs/decisions.md`.
 
 ## Target stack
